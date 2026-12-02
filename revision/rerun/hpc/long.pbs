@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -l select=1:ncpus=1:mem=16gb:cpu_type=rome
+#PBS -l walltime=24:00:00
+#PBS -N rr_long
+#PBS -j oe
+#PBS -o /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/logs/
+# Revision r1 re-run on CX3 (AMD EPYC 7742 nodes, one core per job). Submit from this folder
+# with: qsub -J 1-<number of lines in long.list> long.pbs
+cd /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc
+export MOSEKLM_LICENSE_FILE=$HOME/mosek.lic GRB_LICENSE_FILE=$HOME/gurobi.lic
+export MKL_DEBUG_CPU_TYPE=5 MKL_ENABLE_INSTRUCTIONS=AVX2 OMP_NUM_THREADS=1
+python3 run_index.py ../manifest.tsv long.list $PBS_ARRAY_INDEX 84600

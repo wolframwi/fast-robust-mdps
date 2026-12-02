@@ -16,19 +16,24 @@ ProjectionResult solve_projection_problem(const ProjectionInput& input, ::IloEnv
     throw std::runtime_error("weights must be empty or have the same length as pbar");
   }
 
+  // Revision r1: build each model in its own Concert environment and end it after the
+  // solve. The original code created all objects in the shared environment `env` and never
+  // ended them, so memory grew with every call (and CPLEX slowed down over long runs).
+  (void)env;
+  IloEnv lenv;
   try {
-    IloModel model(env);
-    IloNumVarArray p(env, n, 0.0, 1.0);
-    IloNumVarArray t(env, n, 0.0, IloInfinity);
+    IloModel model(lenv);
+    IloNumVarArray p(lenv, n, 0.0, 1.0);
+    IloNumVarArray t(lenv, n, 0.0, IloInfinity);
 
-    IloExpr sum_p(env);
+    IloExpr sum_p(lenv);
     for (int i = 0; i < n; ++i) {
       sum_p += p[i];
     }
     model.add(sum_p == 1.0);
     sum_p.end();
 
-    IloExpr lhs(env);
+    IloExpr lhs(lenv);
     for (int i = 0; i < n; ++i) {
       lhs += input.b[i] * p[i];
     }
@@ -40,16 +45,16 @@ ProjectionResult solve_projection_problem(const ProjectionInput& input, ::IloEnv
       model.add(t[i] >= -p[i] + input.pbar[i]);
     }
 
-    IloExpr obj(env);
+    IloExpr obj(lenv);
     for (int i = 0; i < n; ++i) {
       double w = input.weights.empty() ? 1.0 : input.weights[i];
       obj += w * t[i];
     }
-    model.add(IloMinimize(env, obj));
+    model.add(IloMinimize(lenv, obj));
     obj.end();
 
     IloCplex cplex(model);
-    cplex.setOut(env.getNullStream());
+    cplex.setOut(lenv.getNullStream());
     cplex.setParam(IloCplex::Param::Threads, 1);
     if (!cplex.solve()) {
       throw std::runtime_error("CPLEX failed to solve L1 projection");
@@ -61,8 +66,10 @@ ProjectionResult solve_projection_problem(const ProjectionInput& input, ::IloEnv
       result.p[i] = cplex.getValue(p[i]);
     }
     result.objective = cplex.getObjValue();
+    lenv.end();
     return result;
   } catch (...) {
+    lenv.end();
     throw;
   }
 }

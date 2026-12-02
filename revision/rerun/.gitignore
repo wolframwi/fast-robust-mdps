@@ -1,0 +1,8 @@
+results/
+smoke/
+cpp/obj/
+cpp/rerun
+cpp/test_fast
+*.log
+manifest.tsv
+nohup.out

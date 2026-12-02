@@ -1,0 +1,5582 @@
+{
+"acc_bellman|burg|fast": [
+4.974530156687251e-07,
+20500,
+0,
+0.0
+],
+"acc_bellman|burg|mosek": [
+0.009933236507094989,
+20499,
+1,
+0.0
+],
+"acc_bellman|burg|reference": [
+0.0,
+20500,
+0,
+0.0
+],
+"acc_bellman|kl|fast": [
+4.969842848367989e-07,
+20500,
+0,
+0.0
+],
+"acc_bellman|kl|mosek": [
+0.0062623836834063695,
+19980,
+520,
+0.0
+],
+"acc_bellman|kl|reference": [
+0.0,
+20500,
+0,
+0.0
+],
+"acc_bellman|l1|cplex": [
+1.4569305918143982e-05,
+20500,
+0,
+0.0
+],
+"acc_bellman|l1|fast": [
+0.0,
+20500,
+0,
+0.0
+],
+"acc_bellman|l1|gurobi": [
+2.3489080447802735e-05,
+20500,
+0,
+0.0
+],
+"acc_bellman|l1|homotopy": [
+9.953661219697096e-07,
+20500,
+0,
+0.0
+],
+"acc_bellman|l1|mosek": [
+1.4184696794927731e-07,
+20500,
+0,
+0.0
+],
+"acc_bellman|l2|cplex": [
+1.0345698212267962,
+20500,
+0,
+0.0
+],
+"acc_bellman|l2|fast": [
+0.0,
+20500,
+0,
+0.0
+],
+"acc_bellman|l2|gurobi": [
+0.09840017949045432,
+20500,
+0,
+0.0
+],
+"acc_bellman|l2|mosek": [
+0.0022661868779323413,
+20500,
+0,
+0.0
+],
+"acc_projection|burg|fast": [
+4.984279655673163e-11,
+444380,
+0,
+0.0
+],
+"acc_projection|burg|mosek": [
+2.9876816753926505e-07,
+444380,
+0,
+0.00026856355725612957
+],
+"acc_projection|burg|reference": [
+0.0,
+444380,
+0,
+0.0
+],
+"acc_projection|kl|fast": [
+4.994316071815774e-11,
+444380,
+0,
+0.0
+],
+"acc_projection|kl|mosek": [
+4.172506876676252e-07,
+444380,
+0,
+0.0003334111752337776
+],
+"acc_projection|kl|reference": [
+0.0,
+444380,
+0,
+0.0
+],
+"acc_projection|l1|cplex": [
+7.732451137165697e-07,
+444380,
+0,
+9.094947017729282e-13
+],
+"acc_projection|l1|fast": [
+0.0,
+444380,
+0,
+0.0
+],
+"acc_projection|l1|gurobi": [
+7.053495229558671e-07,
+444380,
+0,
+9.094947017729282e-13
+],
+"acc_projection|l1|mosek": [
+3.0522465666038556e-09,
+444380,
+0,
+9.094947017729282e-13
+],
+"acc_projection|l2|cplex": [
+2.677735544409643e-08,
+444380,
+0,
+1.5379787441816006e-05
+],
+"acc_projection|l2|fast": [
+0.0,
+444380,
+0,
+9.924974619934801e-09
+],
+"acc_projection|l2|gurobi": [
+1.691053863606129e-08,
+444380,
+0,
+1.3217455518965693e-08
+],
+"acc_projection|l2|mosek": [
+1.767583947154261e-06,
+444380,
+0,
+0.00041022115510713775
+],
+"accuracy": {
+"burg|fast": {
+"above": [
+[
+"syn_S30_A10_r9",
+0.009905004694829245
+],
+[
+"syn_S20_A10_r6",
+0.009902523095718152
+],
+[
+"syn_S70_A10_r3",
+0.009900345545432288
+]
+],
+"max": 0.009905004694829245,
+"median": 0.009847482255793238,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S30_A10_r9"
+},
+"burg|mosek": {
+"above": [
+[
+"syn_S10_A10_r3",
+0.009904657428734254
+],
+[
+"syn_S10_A10_r6",
+0.009903710517292552
+]
+],
+"max": 0.009904657428734254,
+"median": 0.009805935457940507,
+"n": 83,
+"status": {
+"error:MOSEK failed to solve Burg Bellman (sol=1, prob=0)": 122,
+"ok": 83
+},
+"worst": "syn_S10_A10_r3"
+},
+"burg|reference": {
+"above": [],
+"max": 0.0,
+"median": 0.0,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "taxi"
+},
+"kl|fast": {
+"above": [
+[
+"gridworld25",
+0.00991172817262509
+],
+[
+"syn_S90_A90_r8",
+0.009900144789170895
+]
+],
+"max": 0.00991172817262509,
+"median": 0.009843008036753531,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "gridworld25"
+},
+"kl|fom": {
+"above": [
+[
+"gridworld25",
+0.009911595417392505
+]
+],
+"max": 0.009911595417392505,
+"median": 0.00984667781525772,
+"n": 154,
+"status": {
+"target": 154,
+"timeout": 51
+},
+"worst": "gridworld25"
+},
+"kl|mosek": {
+"above": [],
+"max": 0.009892732354707334,
+"median": 0.009838253586206491,
+"n": 116,
+"status": {
+"error:MOSEK failed to solve KL Bellman (sol=1, prob=0)": 89,
+"ok": 116
+},
+"worst": "syn_S80_A10_r3"
+},
+"kl|reference": {
+"above": [],
+"max": 0.0,
+"median": 0.0,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "taxi"
+},
+"l1|cplex": {
+"above": [],
+"max": 0.009899863676565701,
+"median": 0.009854495514687756,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S40_A40_r2"
+},
+"l1|fast": {
+"above": [],
+"max": 0.009899862969277251,
+"median": 0.009854494725459517,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S40_A40_r2"
+},
+"l1|gurobi": {
+"above": [],
+"max": 0.009899863354533522,
+"median": 0.009854495481690151,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S40_A40_r2"
+},
+"l1|homotopy": {
+"above": [],
+"max": 0.009869133508644268,
+"median": 0.009801784435097716,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S70_A10_r10"
+},
+"l1|mosek": {
+"above": [],
+"max": 0.009899864114672141,
+"median": 0.009854495755575954,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S40_A40_r2"
+},
+"l1|reference": {
+"above": [],
+"max": 0.0,
+"median": 0.0,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "taxi"
+},
+"l2|cplex": {
+"above": [
+[
+"inventory50",
+0.022824745827676907
+],
+[
+"perishable50",
+0.013766088979366486
+],
+[
+"machine20",
+0.010601866661744452
+],
+[
+"forest50",
+0.010571676711649047
+],
+[
+"syn_S20_A20_r10",
+0.010499582306763955
+],
+[
+"syn_S10_A10_r3",
+0.0104972332253368
+],
+[
+"syn_S20_A10_r7",
+0.0104964243988519
+],
+[
+"syn_S20_A10_r4",
+0.010459386134897386
+],
+[
+"syn_S10_A10_r4",
+0.010413188866223777
+],
+[
+"syn_S20_A10_r9",
+0.010393028008223837
+],
+[
+"syn_S20_A10_r3",
+0.01035114206264609
+],
+[
+"syn_S20_A10_r8",
+0.010338659629027802
+],
+[
+"syn_S20_A20_r8",
+0.010332370692893278
+],
+[
+"syn_S10_A10_r10",
+0.010303610791083884
+],
+[
+"syn_S20_A20_r6",
+0.010301024778996748
+],
+[
+"syn_S10_A10_r9",
+0.010276141134880845
+],
+[
+"syn_S20_A20_r7",
+0.010257542071926196
+],
+[
+"syn_S20_A20_r3",
+0.010249799447180408
+],
+[
+"syn_S20_A10_r2",
+0.010248329911760834
+],
+[
+"syn_S10_A10_r1",
+0.010248068806291144
+],
+[
+"syn_S10_A10_r2",
+0.010247716686947683
+],
+[
+"syn_S20_A20_r1",
+0.010241589863213107
+],
+[
+"syn_S20_A10_r5",
+0.010239986988054284
+],
+[
+"syn_S20_A20_r5",
+0.010238014180742994
+],
+[
+"syn_S20_A10_r10",
+0.010236340237042896
+],
+[
+"syn_S30_A30_r3",
+0.010233178832351086
+],
+[
+"syn_S10_A10_r6",
+0.010226804527604827
+],
+[
+"syn_S20_A10_r6",
+0.010222986824615532
+],
+[
+"syn_S20_A10_r1",
+0.010215863614860154
+],
+[
+"syn_S20_A20_r9",
+0.01021233997256843
+],
+[
+"chain10",
+0.01020853170563285
+],
+[
+"syn_S10_A10_r7",
+0.01020844822407696
+],
+[
+"syn_S20_A20_r4",
+0.010190975238913325
+],
+[
+"syn_S10_A10_r5",
+0.010190508732520698
+],
+[
+"syn_S30_A10_r1",
+0.010171275510650446
+],
+[
+"syn_S20_A20_r2",
+0.01013899612762259
+],
+[
+"syn_S30_A10_r2",
+0.010126395898375051
+],
+[
+"syn_S30_A10_r8",
+0.010118497948504057
+],
+[
+"syn_S30_A10_r7",
+0.010091435609496102
+],
+[
+"syn_S10_A10_r8",
+0.010089951380038542
+],
+[
+"syn_S30_A10_r10",
+0.01008294693457401
+],
+[
+"syn_S30_A10_r4",
+0.01007703036015073
+],
+[
+"syn_S30_A30_r4",
+0.010046978481312863
+],
+[
+"syn_S30_A10_r3",
+0.010040114610895046
+],
+[
+"syn_S30_A10_r5",
+0.010039542730204687
+],
+[
+"syn_S30_A10_r6",
+0.010006499607847275
+],
+[
+"syn_S30_A10_r9",
+0.010005740553232556
+],
+[
+"syn_S40_A10_r7",
+0.009984058456844025
+],
+[
+"syn_S40_A10_r9",
+0.00997471893941082
+],
+[
+"syn_S40_A10_r1",
+0.009965100955163564
+],
+[
+"syn_S40_A10_r10",
+0.009963938280293405
+],
+[
+"syn_S40_A10_r4",
+0.009954510234436498
+],
+[
+"syn_S40_A10_r3",
+0.009953502758449417
+],
+[
+"syn_S40_A10_r2",
+0.009931113955396143
+],
+[
+"syn_S50_A10_r6",
+0.00992945747700702
+],
+[
+"syn_S40_A10_r8",
+0.009915368278143433
+],
+[
+"syn_S50_A10_r3",
+0.009913185209420305
+],
+[
+"syn_S40_A10_r5",
+0.009909378339933994
+],
+[
+"syn_S50_A10_r10",
+0.009909141454393477
+],
+[
+"syn_S50_A10_r9",
+0.009905508587571887
+],
+[
+"syn_S50_A10_r7",
+0.009903373036770802
+]
+],
+"max": 0.022824745827676907,
+"median": 0.009722998025853968,
+"n": 182,
+"status": {
+"ok": 182,
+"timeout": 23
+},
+"worst": "inventory50"
+},
+"l2|fast": {
+"above": [],
+"max": 0.00989993444066073,
+"median": 0.009847908247543558,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "syn_S70_A70_r6"
+},
+"l2|fom": {
+"above": [],
+"max": 0.009899644814026942,
+"median": 0.00984614420315566,
+"n": 204,
+"status": {
+"target": 204,
+"timeout": 1
+},
+"worst": "syn_S70_A70_r6"
+},
+"l2|gurobi": {
+"above": [],
+"max": 0.009810543714375508,
+"median": 0.008413167558074974,
+"n": 203,
+"status": {
+"ok": 203,
+"timeout": 2
+},
+"worst": "riverswim6"
+},
+"l2|mosek": {
+"above": [
+[
+"inventory50",
+0.01018449881428296
+],
+[
+"forest50",
+0.009985250454668915
+],
+[
+"chain10",
+0.009926154365921036
+],
+[
+"syn_S30_A10_r8",
+0.009922971840779837
+],
+[
+"syn_S70_A10_r6",
+0.009917783959657811
+],
+[
+"syn_S100_A10_r7",
+0.009916780508355316
+],
+[
+"syn_S90_A10_r8",
+0.009909465339156043
+],
+[
+"syn_S10_A10_r4",
+0.009907926235499076
+],
+[
+"syn_S30_A10_r7",
+0.009905974983134058
+],
+[
+"syn_S40_A10_r9",
+0.009905839466881616
+],
+[
+"syn_S70_A70_r2",
+0.009903731143751315
+],
+[
+"syn_S100_A10_r1",
+0.009903654639153103
+],
+[
+"syn_S50_A50_r3",
+0.00990221725416518
+],
+[
+"syn_S30_A30_r1",
+0.009902107782551184
+],
+[
+"syn_S60_A10_r4",
+0.00990167392874497
+],
+[
+"syn_S40_A40_r1",
+0.009900134260831805
+]
+],
+"max": 0.01018449881428296,
+"median": 0.009857720174309748,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "inventory50"
+},
+"l2|reference": {
+"above": [],
+"max": 0.0,
+"median": 0.0,
+"n": 205,
+"status": {
+"ok": 205
+},
+"worst": "taxi"
+}
+},
+"bellman|burg|fast|bench|blackjack|0": 227.267,
+"bellman|burg|fast|bench|capacity50|0": 45.7115,
+"bellman|burg|fast|bench|chain10|0": 8.961,
+"bellman|burg|fast|bench|cliffwalking|0": 44.0215,
+"bellman|burg|fast|bench|forest50|0": 32.650999999999996,
+"bellman|burg|fast|bench|frozenlake4x4|0": 14.9505,
+"bellman|burg|fast|bench|frozenlake8x8|0": 57.7815,
+"bellman|burg|fast|bench|gridworld25|0": 22.601,
+"bellman|burg|fast|bench|inventory50|0": 58.136,
+"bellman|burg|fast|bench|machine20|0": 18.111,
+"bellman|burg|fast|bench|openspiel_grid16|0": 18.471,
+"bellman|burg|fast|bench|perishable50|0": 60.152,
+"bellman|burg|fast|bench|riverswim20|0": 16.8305,
+"bellman|burg|fast|bench|riverswim6|0": 5.6005,
+"bellman|burg|fast|bench|taxi|0": 427.59950000000003,
+"bellman|burg|fast|syn|100|10": 107.173,
+"bellman|burg|fast|syn|100|100": 167.33999999999997,
+"bellman|burg|fast|syn|10|10": 10.4325,
+"bellman|burg|fast|syn|20|10": 17.588,
+"bellman|burg|fast|syn|20|20": 19.9885,
+"bellman|burg|fast|syn|30|10": 24.49575,
+"bellman|burg|fast|syn|30|30": 33.4035,
+"bellman|burg|fast|syn|40|10": 32.3135,
+"bellman|burg|fast|syn|40|40": 48.37125,
+"bellman|burg|fast|syn|50|10": 38.3615,
+"bellman|burg|fast|syn|50|50": 60.722,
+"bellman|burg|fast|syn|60|10": 58.037,
+"bellman|burg|fast|syn|60|60": 79.22,
+"bellman|burg|fast|syn|70|10": 55.4115,
+"bellman|burg|fast|syn|70|70": 101.0655,
+"bellman|burg|fast|syn|80|10": 65.51950000000001,
+"bellman|burg|fast|syn|80|80": 122.38624999999999,
+"bellman|burg|fast|syn|90|10": 89.27025,
+"bellman|burg|fast|syn|90|90": 147.267,
+"bellman|burg|mosek|bench|blackjack|0": 76203.07949999999,
+"bellman|burg|mosek|bench|capacity50|0": 18163.3835,
+"bellman|burg|mosek|bench|chain10|0": 2227.7160000000003,
+"bellman|burg|mosek|bench|cliffwalking|0": 17645.137499999997,
+"bellman|burg|mosek|bench|forest50|0": 7339.335999999999,
+"bellman|burg|mosek|bench|frozenlake4x4|0": 4649.593500000001,
+"bellman|burg|mosek|bench|frozenlake8x8|0": 19531.918,
+"bellman|burg|mosek|bench|gridworld25|0": 10387.877499999999,
+"bellman|burg|mosek|bench|inventory50|0": 20557.941,
+"bellman|burg|mosek|bench|machine20|0": 3619.216,
+"bellman|burg|mosek|bench|openspiel_grid16|0": 6780.621,
+"bellman|burg|mosek|bench|perishable50|0": 17317.826999999997,
+"bellman|burg|mosek|bench|riverswim20|0": 3765.0,
+"bellman|burg|mosek|bench|riverswim6|0": 1510.7669999999998,
+"bellman|burg|mosek|bench|taxi|0": 438466.1385,
+"bellman|burg|mosek|syn|100|10": 89408.35575,
+"bellman|burg|mosek|syn|100|100": 3885544.10425,
+"bellman|burg|mosek|syn|10|10": 8271.721,
+"bellman|burg|mosek|syn|20|10": 15812.05425,
+"bellman|burg|mosek|syn|20|20": 34311.690500000004,
+"bellman|burg|mosek|syn|30|10": 24293.78,
+"bellman|burg|mosek|syn|30|30": 88630.15225,
+"bellman|burg|mosek|syn|40|10": 30421.04625,
+"bellman|burg|mosek|syn|40|40": 167497.86975,
+"bellman|burg|mosek|syn|50|10": 40300.9035,
+"bellman|burg|mosek|syn|50|50": 317229.21775,
+"bellman|burg|mosek|syn|60|10": 50264.72825,
+"bellman|burg|mosek|syn|60|60": 681153.2609999999,
+"bellman|burg|mosek|syn|70|10": 58886.61875000001,
+"bellman|burg|mosek|syn|70|70": 987820.7302499999,
+"bellman|burg|mosek|syn|80|10": 67867.443,
+"bellman|burg|mosek|syn|80|80": 1562032.96,
+"bellman|burg|mosek|syn|90|10": 83010.66425,
+"bellman|burg|mosek|syn|90|90": 2336472.997,
+"bellman|burg|reference|bench|blackjack|0": 2837.558,
+"bellman|burg|reference|bench|capacity50|0": 537.943,
+"bellman|burg|reference|bench|chain10|0": 110.838,
+"bellman|burg|reference|bench|cliffwalking|0": 589.769,
+"bellman|burg|reference|bench|forest50|0": 463.32500000000005,
+"bellman|burg|reference|bench|frozenlake4x4|0": 154.9845,
+"bellman|burg|reference|bench|frozenlake8x8|0": 846.0060000000001,
+"bellman|burg|reference|bench|gridworld25|0": 279.11899999999997,
+"bellman|burg|reference|bench|inventory50|0": 942.284,
+"bellman|burg|reference|bench|machine20|0": 197.376,
+"bellman|burg|reference|bench|openspiel_grid16|0": 244.222,
+"bellman|burg|reference|bench|perishable50|0": 811.1320000000001,
+"bellman|burg|reference|bench|riverswim20|0": 208.642,
+"bellman|burg|reference|bench|riverswim6|0": 69.032,
+"bellman|burg|reference|bench|taxi|0": 6198.129,
+"bellman|burg|reference|syn|100|10": 1464.9415,
+"bellman|burg|reference|syn|100|100": 1775.7617500000001,
+"bellman|burg|reference|syn|10|10": 117.17125,
+"bellman|burg|reference|syn|20|10": 200.186,
+"bellman|burg|reference|syn|20|20": 219.23675,
+"bellman|burg|reference|syn|30|10": 308.502,
+"bellman|burg|reference|syn|30|30": 330.3995,
+"bellman|burg|reference|syn|40|10": 391.07500000000005,
+"bellman|burg|reference|syn|40|40": 615.6089999999999,
+"bellman|burg|reference|syn|50|10": 441.8175,
+"bellman|burg|reference|syn|50|50": 799.1577500000001,
+"bellman|burg|reference|syn|60|10": 720.9110000000001,
+"bellman|burg|reference|syn|60|60": 1009.86775,
+"bellman|burg|reference|syn|70|10": 733.68825,
+"bellman|burg|reference|syn|70|70": 1188.73975,
+"bellman|burg|reference|syn|80|10": 748.4527499999999,
+"bellman|burg|reference|syn|80|80": 1436.1022500000001,
+"bellman|burg|reference|syn|90|10": 1271.33175,
+"bellman|burg|reference|syn|90|90": 1570.74975,
+"bellman|kl|fast|bench|blackjack|0": 891.1025,
+"bellman|kl|fast|bench|capacity50|0": 187.765,
+"bellman|kl|fast|bench|chain10|0": 31.935500000000005,
+"bellman|kl|fast|bench|cliffwalking|0": 186.2405,
+"bellman|kl|fast|bench|forest50|0": 133.56,
+"bellman|kl|fast|bench|frozenlake4x4|0": 46.992000000000004,
+"bellman|kl|fast|bench|frozenlake8x8|0": 232.087,
+"bellman|kl|fast|bench|gridworld25|0": 67.492,
+"bellman|kl|fast|bench|inventory50|0": 236.1915,
+"bellman|kl|fast|bench|machine20|0": 60.567,
+"bellman|kl|fast|bench|openspiel_grid16|0": 74.0175,
+"bellman|kl|fast|bench|perishable50|0": 257.959,
+"bellman|kl|fast|bench|riverswim20|0": 59.972,
+"bellman|kl|fast|bench|riverswim6|0": 20.7305,
+"bellman|kl|fast|bench|taxi|0": 1778.3235,
+"bellman|kl|fast|syn|100|10": 439.35749999999996,
+"bellman|kl|fast|syn|100|100": 626.4585,
+"bellman|kl|fast|syn|10|10": 37.376,
+"bellman|kl|fast|syn|20|10": 63.689499999999995,
+"bellman|kl|fast|syn|20|20": 67.53175,
+"bellman|kl|fast|syn|30|10": 97.21525,
+"bellman|kl|fast|syn|30|30": 121.29875,
+"bellman|kl|fast|syn|40|10": 126.841,
+"bellman|kl|fast|syn|40|40": 199.85575,
+"bellman|kl|fast|syn|50|10": 165.17425,
+"bellman|kl|fast|syn|50|50": 251.00525,
+"bellman|kl|fast|syn|60|10": 228.4345,
+"bellman|kl|fast|syn|60|60": 304.29925000000003,
+"bellman|kl|fast|syn|70|10": 235.35725,
+"bellman|kl|fast|syn|70|70": 394.00275,
+"bellman|kl|fast|syn|80|10": 291.4785,
+"bellman|kl|fast|syn|80|80": 482.84074999999996,
+"bellman|kl|fast|syn|90|10": 355.23275,
+"bellman|kl|fast|syn|90|90": 565.50325,
+"bellman|kl|mosek|bench|blackjack|0": 61309.673,
+"bellman|kl|mosek|bench|capacity50|0": 24522.110999999997,
+"bellman|kl|mosek|bench|chain10|0": 2195.5,
+"bellman|kl|mosek|bench|cliffwalking|0": 22971.5435,
+"bellman|kl|mosek|bench|forest50|0": 7366.2875,
+"bellman|kl|mosek|bench|frozenlake4x4|0": 4517.85,
+"bellman|kl|mosek|bench|frozenlake8x8|0": 27084.428,
+"bellman|kl|mosek|bench|gridworld25|0": 11278.136999999999,
+"bellman|kl|mosek|bench|inventory50|0": 26016.089,
+"bellman|kl|mosek|bench|machine20|0": 3102.3174999999997,
+"bellman|kl|mosek|bench|openspiel_grid16|0": 9116.0235,
+"bellman|kl|mosek|bench|perishable50|0": 23586.1555,
+"bellman|kl|mosek|bench|riverswim20|0": 3372.7124999999996,
+"bellman|kl|mosek|bench|riverswim6|0": 2162.2445,
+"bellman|kl|mosek|bench|taxi|0": 421763.49100000004,
+"bellman|kl|mosek|syn|100|10": 109680.43225,
+"bellman|kl|mosek|syn|100|100": 4039357.128,
+"bellman|kl|mosek|syn|10|10": 11712.35025,
+"bellman|kl|mosek|syn|20|10": 20938.41025,
+"bellman|kl|mosek|syn|20|20": 46426.20125,
+"bellman|kl|mosek|syn|30|10": 32397.067750000002,
+"bellman|kl|mosek|syn|30|30": 111466.16525,
+"bellman|kl|mosek|syn|40|10": 42072.23675,
+"bellman|kl|mosek|syn|40|40": 226681.89275,
+"bellman|kl|mosek|syn|50|10": 54505.4795,
+"bellman|kl|mosek|syn|50|50": 394286.71425,
+"bellman|kl|mosek|syn|60|10": 63920.95975,
+"bellman|kl|mosek|syn|60|60": 644716.338,
+"bellman|kl|mosek|syn|70|10": 76748.6235,
+"bellman|kl|mosek|syn|70|70": 1077987.6845,
+"bellman|kl|mosek|syn|80|10": 90809.59225,
+"bellman|kl|mosek|syn|80|80": 1605514.921,
+"bellman|kl|mosek|syn|90|10": 104166.81125,
+"bellman|kl|mosek|syn|90|90": 2858793.108,
+"bellman|kl|reference|bench|blackjack|0": 3647.7555,
+"bellman|kl|reference|bench|capacity50|0": 702.4875,
+"bellman|kl|reference|bench|chain10|0": 138.234,
+"bellman|kl|reference|bench|cliffwalking|0": 675.9895,
+"bellman|kl|reference|bench|forest50|0": 589.9080000000001,
+"bellman|kl|reference|bench|frozenlake4x4|0": 182.9155,
+"bellman|kl|reference|bench|frozenlake8x8|0": 1066.873,
+"bellman|kl|reference|bench|gridworld25|0": 300.404,
+"bellman|kl|reference|bench|inventory50|0": 1224.0765,
+"bellman|kl|reference|bench|machine20|0": 217.911,
+"bellman|kl|reference|bench|openspiel_grid16|0": 251.2485,
+"bellman|kl|reference|bench|perishable50|0": 1058.245,
+"bellman|kl|reference|bench|riverswim20|0": 242.113,
+"bellman|kl|reference|bench|riverswim6|0": 73.6375,
+"bellman|kl|reference|bench|taxi|0": 6090.6865,
+"bellman|kl|reference|syn|100|10": 1968.24775,
+"bellman|kl|reference|syn|100|100": 2383.3647499999997,
+"bellman|kl|reference|syn|10|10": 142.6465,
+"bellman|kl|reference|syn|20|10": 248.85525,
+"bellman|kl|reference|syn|20|20": 259.55975,
+"bellman|kl|reference|syn|30|10": 370.72575,
+"bellman|kl|reference|syn|30|30": 419.03075,
+"bellman|kl|reference|syn|40|10": 467.43174999999997,
+"bellman|kl|reference|syn|40|40": 838.25175,
+"bellman|kl|reference|syn|50|10": 603.9929999999999,
+"bellman|kl|reference|syn|50|50": 1052.2307500000002,
+"bellman|kl|reference|syn|60|10": 961.25575,
+"bellman|kl|reference|syn|60|60": 1341.7532499999998,
+"bellman|kl|reference|syn|70|10": 894.89375,
+"bellman|kl|reference|syn|70|70": 1618.42025,
+"bellman|kl|reference|syn|80|10": 1034.8600000000001,
+"bellman|kl|reference|syn|80|80": 1869.499,
+"bellman|kl|reference|syn|90|10": 1759.777,
+"bellman|kl|reference|syn|90|90": 2040.318,
+"bellman|l1|cplex|bench|blackjack|0": 8745.2825,
+"bellman|l1|cplex|bench|capacity50|0": 4142.368,
+"bellman|l1|cplex|bench|chain10|0": 463.3935,
+"bellman|l1|cplex|bench|cliffwalking|0": 1232.0305,
+"bellman|l1|cplex|bench|forest50|0": 887.8965,
+"bellman|l1|cplex|bench|frozenlake4x4|0": 786.8415,
+"bellman|l1|cplex|bench|frozenlake8x8|0": 3004.4115,
+"bellman|l1|cplex|bench|gridworld25|0": 824.3710000000001,
+"bellman|l1|cplex|bench|inventory50|0": 3697.3825,
+"bellman|l1|cplex|bench|machine20|0": 558.861,
+"bellman|l1|cplex|bench|openspiel_grid16|0": 643.1175000000001,
+"bellman|l1|cplex|bench|perishable50|0": 3757.469,
+"bellman|l1|cplex|bench|riverswim20|0": 548.645,
+"bellman|l1|cplex|bench|riverswim6|0": 390.441,
+"bellman|l1|cplex|bench|taxi|0": 19217.489500000003,
+"bellman|l1|cplex|syn|100|10": 19511.113250000002,
+"bellman|l1|cplex|syn|100|100": 288129.40950000007,
+"bellman|l1|cplex|syn|10|10": 1101.408,
+"bellman|l1|cplex|syn|20|10": 2686.8815,
+"bellman|l1|cplex|syn|20|20": 5367.003500000001,
+"bellman|l1|cplex|syn|30|10": 4042.81975,
+"bellman|l1|cplex|syn|30|30": 14887.63225,
+"bellman|l1|cplex|syn|40|10": 5898.10625,
+"bellman|l1|cplex|syn|40|40": 32291.339999999997,
+"bellman|l1|cplex|syn|50|10": 7351.8462500000005,
+"bellman|l1|cplex|syn|50|50": 52266.195250000004,
+"bellman|l1|cplex|syn|60|10": 9135.552500000002,
+"bellman|l1|cplex|syn|60|60": 194473.40625,
+"bellman|l1|cplex|syn|70|10": 11786.281500000001,
+"bellman|l1|cplex|syn|70|70": 369669.06224999996,
+"bellman|l1|cplex|syn|80|10": 14672.075499999999,
+"bellman|l1|cplex|syn|80|80": 132549.973,
+"bellman|l1|cplex|syn|90|10": 16247.50325,
+"bellman|l1|cplex|syn|90|90": 202618.08224999998,
+"bellman|l1|fast|bench|blackjack|0": 16.240000000000002,
+"bellman|l1|fast|bench|capacity50|0": 6.8955,
+"bellman|l1|fast|bench|chain10|0": 1.0105,
+"bellman|l1|fast|bench|cliffwalking|0": 4.03,
+"bellman|l1|fast|bench|forest50|0": 2.35,
+"bellman|l1|fast|bench|frozenlake4x4|0": 2.23,
+"bellman|l1|fast|bench|frozenlake8x8|0": 5.755,
+"bellman|l1|fast|bench|gridworld25|0": 2.3105,
+"bellman|l1|fast|bench|inventory50|0": 6.859999999999999,
+"bellman|l1|fast|bench|machine20|0": 1.1,
+"bellman|l1|fast|bench|openspiel_grid16|0": 2.04,
+"bellman|l1|fast|bench|perishable50|0": 6.855,
+"bellman|l1|fast|bench|riverswim20|0": 1.38,
+"bellman|l1|fast|bench|riverswim6|0": 0.9744999999999999,
+"bellman|l1|fast|bench|taxi|0": 64.90650000000001,
+"bellman|l1|fast|syn|100|10": 59.70925,
+"bellman|l1|fast|syn|100|100": 561.4905,
+"bellman|l1|fast|syn|10|10": 4.5,
+"bellman|l1|fast|syn|20|10": 8.90775,
+"bellman|l1|fast|syn|20|20": 18.917749999999998,
+"bellman|l1|fast|syn|30|10": 13.4255,
+"bellman|l1|fast|syn|30|30": 36.153499999999994,
+"bellman|l1|fast|syn|40|10": 18.3755,
+"bellman|l1|fast|syn|40|40": 68.2645,
+"bellman|l1|fast|syn|50|10": 21.9685,
+"bellman|l1|fast|syn|50|50": 99.3005,
+"bellman|l1|fast|syn|60|10": 31.08325,
+"bellman|l1|fast|syn|60|60": 163.78,
+"bellman|l1|fast|syn|70|10": 38.641000000000005,
+"bellman|l1|fast|syn|70|70": 260.0645,
+"bellman|l1|fast|syn|80|10": 44.3485,
+"bellman|l1|fast|syn|80|80": 323.70324999999997,
+"bellman|l1|fast|syn|90|10": 47.12625,
+"bellman|l1|fast|syn|90|90": 406.48650000000004,
+"bellman|l1|gurobi|bench|blackjack|0": 5885.0665,
+"bellman|l1|gurobi|bench|capacity50|0": 2801.139,
+"bellman|l1|gurobi|bench|chain10|0": 361.8005,
+"bellman|l1|gurobi|bench|cliffwalking|0": 1500.6885000000002,
+"bellman|l1|gurobi|bench|forest50|0": 947.294,
+"bellman|l1|gurobi|bench|frozenlake4x4|0": 626.2715000000001,
+"bellman|l1|gurobi|bench|frozenlake8x8|0": 1872.313,
+"bellman|l1|gurobi|bench|gridworld25|0": 885.0074999999999,
+"bellman|l1|gurobi|bench|inventory50|0": 2625.6385,
+"bellman|l1|gurobi|bench|machine20|0": 471.0335,
+"bellman|l1|gurobi|bench|openspiel_grid16|0": 711.4095,
+"bellman|l1|gurobi|bench|perishable50|0": 2576.4865,
+"bellman|l1|gurobi|bench|riverswim20|0": 478.788,
+"bellman|l1|gurobi|bench|riverswim6|0": 268.24300000000005,
+"bellman|l1|gurobi|bench|taxi|0": 19886.377,
+"bellman|l1|gurobi|syn|100|10": 13256.437249999999,
+"bellman|l1|gurobi|syn|100|100": 501433.69649999996,
+"bellman|l1|gurobi|syn|10|10": 1155.79425,
+"bellman|l1|gurobi|syn|20|10": 2292.582,
+"bellman|l1|gurobi|syn|20|20": 4540.30025,
+"bellman|l1|gurobi|syn|30|10": 3409.277,
+"bellman|l1|gurobi|syn|30|30": 10454.02025,
+"bellman|l1|gurobi|syn|40|10": 4621.2945,
+"bellman|l1|gurobi|syn|40|40": 19490.8365,
+"bellman|l1|gurobi|syn|50|10": 5999.632,
+"bellman|l1|gurobi|syn|50|50": 34899.606,
+"bellman|l1|gurobi|syn|60|10": 7462.57375,
+"bellman|l1|gurobi|syn|60|60": 58923.481499999994,
+"bellman|l1|gurobi|syn|70|10": 9325.08775,
+"bellman|l1|gurobi|syn|70|70": 109215.299,
+"bellman|l1|gurobi|syn|80|10": 10443.96875,
+"bellman|l1|gurobi|syn|80|80": 176914.71600000001,
+"bellman|l1|gurobi|syn|90|10": 11468.64175,
+"bellman|l1|gurobi|syn|90|90": 271784.464,
+"bellman|l1|homotopy|bench|blackjack|0": 216.0965,
+"bellman|l1|homotopy|bench|capacity50|0": 57.6565,
+"bellman|l1|homotopy|bench|chain10|0": 1.7799999999999998,
+"bellman|l1|homotopy|bench|cliffwalking|0": 5.73,
+"bellman|l1|homotopy|bench|forest50|0": 3.31,
+"bellman|l1|homotopy|bench|frozenlake4x4|0": 5.6555,
+"bellman|l1|homotopy|bench|frozenlake8x8|0": 18.1155,
+"bellman|l1|homotopy|bench|gridworld25|0": 2.9050000000000002,
+"bellman|l1|homotopy|bench|inventory50|0": 59.677,
+"bellman|l1|homotopy|bench|machine20|0": 1.51,
+"bellman|l1|homotopy|bench|openspiel_grid16|0": 2.6005000000000003,
+"bellman|l1|homotopy|bench|perishable50|0": 53.486999999999995,
+"bellman|l1|homotopy|bench|riverswim20|0": 2.835,
+"bellman|l1|homotopy|bench|riverswim6|0": 1.485,
+"bellman|l1|homotopy|bench|taxi|0": 47.3815,
+"bellman|l1|homotopy|syn|100|10": 4365.9075,
+"bellman|l1|homotopy|syn|100|100": 42599.661250000005,
+"bellman|l1|homotopy|syn|10|10": 10.8355,
+"bellman|l1|homotopy|syn|20|10": 57.794250000000005,
+"bellman|l1|homotopy|syn|20|20": 116.936,
+"bellman|l1|homotopy|syn|30|10": 152.36725,
+"bellman|l1|homotopy|syn|30|30": 451.99424999999997,
+"bellman|l1|homotopy|syn|40|10": 310.71774999999997,
+"bellman|l1|homotopy|syn|40|40": 1291.7205,
+"bellman|l1|homotopy|syn|50|10": 583.00125,
+"bellman|l1|homotopy|syn|50|50": 2953.7560000000003,
+"bellman|l1|homotopy|syn|60|10": 1014.001,
+"bellman|l1|homotopy|syn|60|60": 5633.74225,
+"bellman|l1|homotopy|syn|70|10": 1603.4267499999999,
+"bellman|l1|homotopy|syn|70|70": 10922.955,
+"bellman|l1|homotopy|syn|80|10": 2298.10525,
+"bellman|l1|homotopy|syn|80|80": 18103.187,
+"bellman|l1|homotopy|syn|90|10": 3124.871,
+"bellman|l1|homotopy|syn|90|90": 28590.218249999998,
+"bellman|l1|mosek|bench|blackjack|0": 19792.554,
+"bellman|l1|mosek|bench|capacity50|0": 8506.7405,
+"bellman|l1|mosek|bench|chain10|0": 1171.81,
+"bellman|l1|mosek|bench|cliffwalking|0": 5187.1145,
+"bellman|l1|mosek|bench|forest50|0": 3239.487,
+"bellman|l1|mosek|bench|frozenlake4x4|0": 2281.307,
+"bellman|l1|mosek|bench|frozenlake8x8|0": 6489.609,
+"bellman|l1|mosek|bench|gridworld25|0": 3129.3175,
+"bellman|l1|mosek|bench|inventory50|0": 7620.038500000001,
+"bellman|l1|mosek|bench|machine20|0": 1903.4850000000001,
+"bellman|l1|mosek|bench|openspiel_grid16|0": 2503.783,
+"bellman|l1|mosek|bench|perishable50|0": 7399.454,
+"bellman|l1|mosek|bench|riverswim20|0": 2338.6315,
+"bellman|l1|mosek|bench|riverswim6|0": 933.252,
+"bellman|l1|mosek|bench|taxi|0": 73811.3225,
+"bellman|l1|mosek|syn|100|10": 37091.45125,
+"bellman|l1|mosek|syn|100|100": 452492.11075,
+"bellman|l1|mosek|syn|10|10": 3991.01,
+"bellman|l1|mosek|syn|20|10": 7541.7955,
+"bellman|l1|mosek|syn|20|20": 15245.05725,
+"bellman|l1|mosek|syn|30|10": 10555.561,
+"bellman|l1|mosek|syn|30|30": 33645.62875,
+"bellman|l1|mosek|syn|40|10": 14290.8545,
+"bellman|l1|mosek|syn|40|40": 58645.704750000004,
+"bellman|l1|mosek|syn|50|10": 18017.5635,
+"bellman|l1|mosek|syn|50|50": 98201.78225,
+"bellman|l1|mosek|syn|60|10": 21566.65325,
+"bellman|l1|mosek|syn|60|60": 142016.62774999999,
+"bellman|l1|mosek|syn|70|10": 26387.544,
+"bellman|l1|mosek|syn|70|70": 210111.19375,
+"bellman|l1|mosek|syn|80|10": 30207.192,
+"bellman|l1|mosek|syn|80|80": 278118.1715,
+"bellman|l1|mosek|syn|90|10": 32505.873,
+"bellman|l1|mosek|syn|90|90": 371776.72000000003,
+"bellman|l2|cplex|bench|blackjack|0": 24283.000999999997,
+"bellman|l2|cplex|bench|capacity50|0": 9821.5595,
+"bellman|l2|cplex|bench|chain10|0": 1229.326,
+"bellman|l2|cplex|bench|cliffwalking|0": 8884.646,
+"bellman|l2|cplex|bench|forest50|0": 4564.216,
+"bellman|l2|cplex|bench|frozenlake4x4|0": 2773.1849999999995,
+"bellman|l2|cplex|bench|frozenlake8x8|0": 10551.8285,
+"bellman|l2|cplex|bench|gridworld25|0": 5235.72,
+"bellman|l2|cplex|bench|inventory50|0": 11478.4595,
+"bellman|l2|cplex|bench|machine20|0": 2527.5860000000002,
+"bellman|l2|cplex|bench|openspiel_grid16|0": 5313.343,
+"bellman|l2|cplex|bench|perishable50|0": 10976.5965,
+"bellman|l2|cplex|bench|riverswim20|0": 2644.359,
+"bellman|l2|cplex|bench|riverswim6|0": 878.8489999999999,
+"bellman|l2|cplex|bench|taxi|0": 153844.71749999997,
+"bellman|l2|cplex|syn|100|10": 50609.638999999996,
+"bellman|l2|cplex|syn|100|100": 2746364.35925,
+"bellman|l2|cplex|syn|10|10": 4617.189249999999,
+"bellman|l2|cplex|syn|20|10": 10806.909749999999,
+"bellman|l2|cplex|syn|20|20": 20777.58475,
+"bellman|l2|cplex|syn|30|10": 17074.18825,
+"bellman|l2|cplex|syn|30|30": 86313.14775,
+"bellman|l2|cplex|syn|40|10": 19049.640499999998,
+"bellman|l2|cplex|syn|40|40": 169830.727,
+"bellman|l2|cplex|syn|50|10": 24155.141750000003,
+"bellman|l2|cplex|syn|50|50": 362118.63875,
+"bellman|l2|cplex|syn|60|10": 28005.447500000002,
+"bellman|l2|cplex|syn|60|60": 624872.76575,
+"bellman|l2|cplex|syn|70|10": 34393.782,
+"bellman|l2|cplex|syn|70|70": 1006434.94525,
+"bellman|l2|cplex|syn|80|10": 37776.9615,
+"bellman|l2|cplex|syn|80|80": 1381452.41175,
+"bellman|l2|cplex|syn|90|10": 44738.8145,
+"bellman|l2|cplex|syn|90|90": 2024316.3555,
+"bellman|l2|fast|bench|blackjack|0": 208.911,
+"bellman|l2|fast|bench|capacity50|0": 25.425,
+"bellman|l2|fast|bench|chain10|0": 1.76,
+"bellman|l2|fast|bench|cliffwalking|0": 6.23,
+"bellman|l2|fast|bench|forest50|0": 4.025,
+"bellman|l2|fast|bench|frozenlake4x4|0": 6.035,
+"bellman|l2|fast|bench|frozenlake8x8|0": 33.051,
+"bellman|l2|fast|bench|gridworld25|0": 3.276,
+"bellman|l2|fast|bench|inventory50|0": 19.135,
+"bellman|l2|fast|bench|machine20|0": 1.6500000000000001,
+"bellman|l2|fast|bench|openspiel_grid16|0": 3.635,
+"bellman|l2|fast|bench|perishable50|0": 17.82,
+"bellman|l2|fast|bench|riverswim20|0": 2.2505,
+"bellman|l2|fast|bench|riverswim6|0": 1.31,
+"bellman|l2|fast|bench|taxi|0": 186.9,
+"bellman|l2|fast|syn|100|10": 165.265,
+"bellman|l2|fast|syn|100|100": 1604.35875,
+"bellman|l2|fast|syn|10|10": 7.68025,
+"bellman|l2|fast|syn|20|10": 19.6635,
+"bellman|l2|fast|syn|20|20": 35.6085,
+"bellman|l2|fast|syn|30|10": 29.671,
+"bellman|l2|fast|syn|30|30": 84.79249999999999,
+"bellman|l2|fast|syn|40|10": 42.88125,
+"bellman|l2|fast|syn|40|40": 169.01299999999998,
+"bellman|l2|fast|syn|50|10": 58.9845,
+"bellman|l2|fast|syn|50|50": 269.30525,
+"bellman|l2|fast|syn|60|10": 80.31975,
+"bellman|l2|fast|syn|60|60": 464.48199999999997,
+"bellman|l2|fast|syn|70|10": 96.958,
+"bellman|l2|fast|syn|70|70": 661.36825,
+"bellman|l2|fast|syn|80|10": 118.13575,
+"bellman|l2|fast|syn|80|80": 901.8325,
+"bellman|l2|fast|syn|90|10": 141.98175,
+"bellman|l2|fast|syn|90|90": 1280.196,
+"bellman|l2|gurobi|bench|blackjack|0": 12189.333999999999,
+"bellman|l2|gurobi|bench|capacity50|0": 5072.148,
+"bellman|l2|gurobi|bench|chain10|0": 533.2305,
+"bellman|l2|gurobi|bench|cliffwalking|0": 4345.215,
+"bellman|l2|gurobi|bench|forest50|0": 2155.0665,
+"bellman|l2|gurobi|bench|frozenlake4x4|0": 1200.2075,
+"bellman|l2|gurobi|bench|frozenlake8x8|0": 4479.038500000001,
+"bellman|l2|gurobi|bench|gridworld25|0": 2290.416,
+"bellman|l2|gurobi|bench|inventory50|0": 5103.5005,
+"bellman|l2|gurobi|bench|machine20|0": 899.4014999999999,
+"bellman|l2|gurobi|bench|openspiel_grid16|0": 2496.616,
+"bellman|l2|gurobi|bench|perishable50|0": 4850.8305,
+"bellman|l2|gurobi|bench|riverswim20|0": 806.586,
+"bellman|l2|gurobi|bench|riverswim6|0": 415.296,
+"bellman|l2|gurobi|bench|taxi|0": 62478.793999999994,
+"bellman|l2|gurobi|syn|100|10": 18820.170749999997,
+"bellman|l2|gurobi|syn|100|100": 253493.46750000003,
+"bellman|l2|gurobi|syn|10|10": 3232.46025,
+"bellman|l2|gurobi|syn|20|10": 5749.59775,
+"bellman|l2|gurobi|syn|20|20": 12937.85225,
+"bellman|l2|gurobi|syn|30|10": 7653.27725,
+"bellman|l2|gurobi|syn|30|30": 24882.71725,
+"bellman|l2|gurobi|syn|40|10": 9362.295999999998,
+"bellman|l2|gurobi|syn|40|40": 44126.49025,
+"bellman|l2|gurobi|syn|50|10": 10889.82575,
+"bellman|l2|gurobi|syn|50|50": 65617.7765,
+"bellman|l2|gurobi|syn|60|10": 12657.27375,
+"bellman|l2|gurobi|syn|60|60": 99695.678,
+"bellman|l2|gurobi|syn|70|10": 14025.595000000001,
+"bellman|l2|gurobi|syn|70|70": 123398.11275,
+"bellman|l2|gurobi|syn|80|10": 15206.942,
+"bellman|l2|gurobi|syn|80|80": 154838.838,
+"bellman|l2|gurobi|syn|90|10": 17073.938000000002,
+"bellman|l2|gurobi|syn|90|90": 213052.48775,
+"bellman|l2|mosek|bench|blackjack|0": 7896.3645,
+"bellman|l2|mosek|bench|capacity50|0": 3705.4925000000003,
+"bellman|l2|mosek|bench|chain10|0": 1115.863,
+"bellman|l2|mosek|bench|cliffwalking|0": 3186.167,
+"bellman|l2|mosek|bench|forest50|0": 2404.715,
+"bellman|l2|mosek|bench|frozenlake4x4|0": 1710.767,
+"bellman|l2|mosek|bench|frozenlake8x8|0": 4051.1699999999996,
+"bellman|l2|mosek|bench|gridworld25|0": 2372.4480000000003,
+"bellman|l2|mosek|bench|inventory50|0": 3984.538,
+"bellman|l2|mosek|bench|machine20|0": 1338.395,
+"bellman|l2|mosek|bench|openspiel_grid16|0": 3025.482,
+"bellman|l2|mosek|bench|perishable50|0": 3652.7105,
+"bellman|l2|mosek|bench|riverswim20|0": 1423.121,
+"bellman|l2|mosek|bench|riverswim6|0": 1233.958,
+"bellman|l2|mosek|bench|taxi|0": 36603.1985,
+"bellman|l2|mosek|syn|100|10": 12334.513749999998,
+"bellman|l2|mosek|syn|100|100": 159255.5545,
+"bellman|l2|mosek|syn|10|10": 3047.83925,
+"bellman|l2|mosek|syn|20|10": 4157.06875,
+"bellman|l2|mosek|syn|20|20": 7661.21775,
+"bellman|l2|mosek|syn|30|10": 5240.89325,
+"bellman|l2|mosek|syn|30|30": 14596.482250000001,
+"bellman|l2|mosek|syn|40|10": 5645.3845,
+"bellman|l2|mosek|syn|40|40": 24119.495750000002,
+"bellman|l2|mosek|syn|50|10": 6658.3330000000005,
+"bellman|l2|mosek|syn|50|50": 34845.800749999995,
+"bellman|l2|mosek|syn|60|10": 7564.57575,
+"bellman|l2|mosek|syn|60|60": 57343.41725,
+"bellman|l2|mosek|syn|70|10": 9281.1995,
+"bellman|l2|mosek|syn|70|70": 74799.527,
+"bellman|l2|mosek|syn|80|10": 9777.15325,
+"bellman|l2|mosek|syn|80|80": 97981.37950000001,
+"bellman|l2|mosek|syn|90|10": 11219.130500000001,
+"bellman|l2|mosek|syn|90|90": 130676.79000000001,
+"projection|burg|fast|bench|blackjack|0": 14.2055,
+"projection|burg|fast|bench|capacity50|0": 2.075,
+"projection|burg|fast|bench|chain10|0": 0.715,
+"projection|burg|fast|bench|cliffwalking|0": 2.0404999999999998,
+"projection|burg|fast|bench|forest50|0": 1.8399999999999999,
+"projection|burg|fast|bench|frozenlake4x4|0": 0.8899999999999999,
+"projection|burg|fast|bench|frozenlake8x8|0": 2.57,
+"projection|burg|fast|bench|gridworld25|0": 1.22,
+"projection|burg|fast|bench|inventory50|0": 2.0,
+"projection|burg|fast|bench|machine20|0": 1.0350000000000001,
+"projection|burg|fast|bench|openspiel_grid16|0": 0.7999999999999999,
+"projection|burg|fast|bench|perishable50|0": 1.9700000000000002,
+"projection|burg|fast|bench|riverswim20|0": 1.1749999999999998,
+"projection|burg|fast|bench|riverswim6|0": 0.5,
+"projection|burg|fast|bench|taxi|0": 21.0805,
+"projection|burg|fast|syn|100|10": 4.060499999999999,
+"projection|burg|fast|syn|100|100": 3.6500000000000004,
+"projection|burg|fast|syn|10|10": 0.65225,
+"projection|burg|fast|syn|20|10": 1.0295,
+"projection|burg|fast|syn|20|20": 1.0354999999999999,
+"projection|burg|fast|syn|30|10": 1.36775,
+"projection|burg|fast|syn|30|30": 1.32,
+"projection|burg|fast|syn|40|10": 1.68,
+"projection|burg|fast|syn|40|40": 1.665,
+"projection|burg|fast|syn|50|10": 2.05025,
+"projection|burg|fast|syn|50|50": 1.9605000000000001,
+"projection|burg|fast|syn|60|10": 2.425,
+"projection|burg|fast|syn|60|60": 2.315,
+"projection|burg|fast|syn|70|10": 2.845,
+"projection|burg|fast|syn|70|70": 2.6605,
+"projection|burg|fast|syn|80|10": 3.05,
+"projection|burg|fast|syn|80|80": 3.045,
+"projection|burg|fast|syn|90|10": 3.4355,
+"projection|burg|fast|syn|90|90": 3.48,
+"projection|burg|mosek|bench|blackjack|0": 25712.7275,
+"projection|burg|mosek|bench|capacity50|0": 3919.0604999999996,
+"projection|burg|mosek|bench|chain10|0": 1083.377,
+"projection|burg|mosek|bench|cliffwalking|0": 3101.209,
+"projection|burg|mosek|bench|forest50|0": 3881.6549999999997,
+"projection|burg|mosek|bench|frozenlake4x4|0": 1238.9850000000001,
+"projection|burg|mosek|bench|frozenlake8x8|0": 3760.9615,
+"projection|burg|mosek|bench|gridworld25|0": 2230.942,
+"projection|burg|mosek|bench|inventory50|0": 3422.6940000000004,
+"projection|burg|mosek|bench|machine20|0": 1817.5995,
+"projection|burg|mosek|bench|openspiel_grid16|0": 1450.2735000000002,
+"projection|burg|mosek|bench|perishable50|0": 3595.7345000000005,
+"projection|burg|mosek|bench|riverswim20|0": 2889.8575,
+"projection|burg|mosek|bench|riverswim6|0": 965.492,
+"projection|burg|mosek|bench|taxi|0": 30852.212,
+"projection|burg|mosek|syn|100|10": 6434.349,
+"projection|burg|mosek|syn|100|100": 6656.0525,
+"projection|burg|mosek|syn|10|10": 1153.43025,
+"projection|burg|mosek|syn|20|10": 1796.39475,
+"projection|burg|mosek|syn|20|20": 1700.5884999999998,
+"projection|burg|mosek|syn|30|10": 2093.6825,
+"projection|burg|mosek|syn|30|30": 2143.9195,
+"projection|burg|mosek|syn|40|10": 2602.92675,
+"projection|burg|mosek|syn|40|40": 2618.9335,
+"projection|burg|mosek|syn|50|10": 3263.3855,
+"projection|burg|mosek|syn|50|50": 3237.5685000000003,
+"projection|burg|mosek|syn|60|10": 3761.9897499999997,
+"projection|burg|mosek|syn|60|60": 3830.7927499999996,
+"projection|burg|mosek|syn|70|10": 4527.68,
+"projection|burg|mosek|syn|70|70": 4773.91175,
+"projection|burg|mosek|syn|80|10": 5063.60025,
+"projection|burg|mosek|syn|80|80": 5382.791499999999,
+"projection|burg|mosek|syn|90|10": 5722.248500000001,
+"projection|burg|mosek|syn|90|90": 6402.91075,
+"projection|burg|reference|bench|blackjack|0": 147.36950000000002,
+"projection|burg|reference|bench|capacity50|0": 16.781000000000002,
+"projection|burg|reference|bench|chain10|0": 4.1095,
+"projection|burg|reference|bench|cliffwalking|0": 17.4605,
+"projection|burg|reference|bench|forest50|0": 19.516,
+"projection|burg|reference|bench|frozenlake4x4|0": 6.231,
+"projection|burg|reference|bench|frozenlake8x8|0": 20.711,
+"projection|burg|reference|bench|gridworld25|0": 9.49,
+"projection|burg|reference|bench|inventory50|0": 17.951,
+"projection|burg|reference|bench|machine20|0": 7.68,
+"projection|burg|reference|bench|openspiel_grid16|0": 6.31,
+"projection|burg|reference|bench|perishable50|0": 18.0805,
+"projection|burg|reference|bench|riverswim20|0": 7.3255,
+"projection|burg|reference|bench|riverswim6|0": 2.88,
+"projection|burg|reference|bench|taxi|0": 233.087,
+"projection|burg|reference|syn|100|10": 33.226,
+"projection|burg|reference|syn|100|100": 32.7715,
+"projection|burg|reference|syn|10|10": 3.9850000000000003,
+"projection|burg|reference|syn|20|10": 7.422499999999999,
+"projection|burg|reference|syn|20|20": 7.49025,
+"projection|burg|reference|syn|30|10": 10.37525,
+"projection|burg|reference|syn|30|30": 10.027750000000001,
+"projection|burg|reference|syn|40|10": 13.168,
+"projection|burg|reference|syn|40|40": 12.89525,
+"projection|burg|reference|syn|50|10": 16.610750000000003,
+"projection|burg|reference|syn|50|50": 16.311,
+"projection|burg|reference|syn|60|10": 20.42325,
+"projection|burg|reference|syn|60|60": 19.9055,
+"projection|burg|reference|syn|70|10": 23.913249999999998,
+"projection|burg|reference|syn|70|70": 24.481,
+"projection|burg|reference|syn|80|10": 26.36575,
+"projection|burg|reference|syn|80|80": 26.180500000000002,
+"projection|burg|reference|syn|90|10": 29.819000000000003,
+"projection|burg|reference|syn|90|90": 29.570999999999998,
+"projection|kl|fast|bench|blackjack|0": 70.572,
+"projection|kl|fast|bench|capacity50|0": 10.07,
+"projection|kl|fast|bench|chain10|0": 2.7,
+"projection|kl|fast|bench|cliffwalking|0": 10.010000000000002,
+"projection|kl|fast|bench|forest50|0": 9.4,
+"projection|kl|fast|bench|frozenlake4x4|0": 3.05,
+"projection|kl|fast|bench|frozenlake8x8|0": 12.6955,
+"projection|kl|fast|bench|gridworld25|0": 4.8,
+"projection|kl|fast|bench|inventory50|0": 9.84,
+"projection|kl|fast|bench|machine20|0": 4.651,
+"projection|kl|fast|bench|openspiel_grid16|0": 3.46,
+"projection|kl|fast|bench|perishable50|0": 10.020000000000001,
+"projection|kl|fast|bench|riverswim20|0": 4.5954999999999995,
+"projection|kl|fast|bench|riverswim6|0": 1.5655000000000001,
+"projection|kl|fast|bench|taxi|0": 102.173,
+"projection|kl|fast|syn|100|10": 20.390499999999996,
+"projection|kl|fast|syn|100|100": 19.941000000000003,
+"projection|kl|fast|syn|10|10": 2.54275,
+"projection|kl|fast|syn|20|10": 4.24775,
+"projection|kl|fast|syn|20|20": 4.26525,
+"projection|kl|fast|syn|30|10": 6.285,
+"projection|kl|fast|syn|30|30": 6.063,
+"projection|kl|fast|syn|40|10": 8.1705,
+"projection|kl|fast|syn|40|40": 8.14,
+"projection|kl|fast|syn|50|10": 10.435500000000001,
+"projection|kl|fast|syn|50|50": 9.685,
+"projection|kl|fast|syn|60|10": 12.020500000000002,
+"projection|kl|fast|syn|60|60": 11.341,
+"projection|kl|fast|syn|70|10": 14.701,
+"projection|kl|fast|syn|70|70": 13.9255,
+"projection|kl|fast|syn|80|10": 16.3055,
+"projection|kl|fast|syn|80|80": 15.774999999999999,
+"projection|kl|fast|syn|90|10": 17.036,
+"projection|kl|fast|syn|90|90": 18.2205,
+"projection|kl|mosek|bench|blackjack|0": 20787.5605,
+"projection|kl|mosek|bench|capacity50|0": 2998.465,
+"projection|kl|mosek|bench|chain10|0": 1424.709,
+"projection|kl|mosek|bench|cliffwalking|0": 3938.8835,
+"projection|kl|mosek|bench|forest50|0": 3498.2635,
+"projection|kl|mosek|bench|frozenlake4x4|0": 1490.9175,
+"projection|kl|mosek|bench|frozenlake8x8|0": 3734.3165,
+"projection|kl|mosek|bench|gridworld25|0": 1911.549,
+"projection|kl|mosek|bench|inventory50|0": 4178.7035,
+"projection|kl|mosek|bench|machine20|0": 1539.7044999999998,
+"projection|kl|mosek|bench|openspiel_grid16|0": 1476.603,
+"projection|kl|mosek|bench|perishable50|0": 3488.2840000000006,
+"projection|kl|mosek|bench|riverswim20|0": 1866.1855,
+"projection|kl|mosek|bench|riverswim6|0": 951.3875,
+"projection|kl|mosek|bench|taxi|0": 30983.441,
+"projection|kl|mosek|syn|100|10": 6301.6835,
+"projection|kl|mosek|syn|100|100": 6117.822,
+"projection|kl|mosek|syn|10|10": 1350.7372500000001,
+"projection|kl|mosek|syn|20|10": 1738.01675,
+"projection|kl|mosek|syn|20|20": 1669.1275,
+"projection|kl|mosek|syn|30|10": 2113.64025,
+"projection|kl|mosek|syn|30|30": 2347.7394999999997,
+"projection|kl|mosek|syn|40|10": 2552.857,
+"projection|kl|mosek|syn|40|40": 2631.78525,
+"projection|kl|mosek|syn|50|10": 3072.366,
+"projection|kl|mosek|syn|50|50": 3221.101,
+"projection|kl|mosek|syn|60|10": 3725.105,
+"projection|kl|mosek|syn|60|60": 3959.1247500000004,
+"projection|kl|mosek|syn|70|10": 4497.2695,
+"projection|kl|mosek|syn|70|70": 4523.381249999999,
+"projection|kl|mosek|syn|80|10": 4719.61175,
+"projection|kl|mosek|syn|80|80": 5244.61075,
+"projection|kl|mosek|syn|90|10": 5370.31075,
+"projection|kl|mosek|syn|90|90": 5639.9625,
+"projection|kl|reference|bench|blackjack|0": 92.24300000000001,
+"projection|kl|reference|bench|capacity50|0": 12.690000000000001,
+"projection|kl|reference|bench|chain10|0": 3.19,
+"projection|kl|reference|bench|cliffwalking|0": 13.44,
+"projection|kl|reference|bench|forest50|0": 14.219999999999999,
+"projection|kl|reference|bench|frozenlake4x4|0": 4.575,
+"projection|kl|reference|bench|frozenlake8x8|0": 17.0555,
+"projection|kl|reference|bench|gridworld25|0": 7.829999999999999,
+"projection|kl|reference|bench|inventory50|0": 14.016000000000002,
+"projection|kl|reference|bench|machine20|0": 5.08,
+"projection|kl|reference|bench|openspiel_grid16|0": 4.9905,
+"projection|kl|reference|bench|perishable50|0": 13.975000000000001,
+"projection|kl|reference|bench|riverswim20|0": 6.1850000000000005,
+"projection|kl|reference|bench|riverswim6|0": 2.5204999999999997,
+"projection|kl|reference|bench|taxi|0": 136.404,
+"projection|kl|reference|syn|100|10": 26.110999999999997,
+"projection|kl|reference|syn|100|100": 26.26075,
+"projection|kl|reference|syn|10|10": 3.50275,
+"projection|kl|reference|syn|20|10": 6.0005,
+"projection|kl|reference|syn|20|20": 5.795249999999999,
+"projection|kl|reference|syn|30|10": 7.96775,
+"projection|kl|reference|syn|30|30": 8.553250000000002,
+"projection|kl|reference|syn|40|10": 10.5855,
+"projection|kl|reference|syn|40|40": 10.485,
+"projection|kl|reference|syn|50|10": 12.95525,
+"projection|kl|reference|syn|50|50": 13.5755,
+"projection|kl|reference|syn|60|10": 16.259999999999998,
+"projection|kl|reference|syn|60|60": 16.606,
+"projection|kl|reference|syn|70|10": 19.5355,
+"projection|kl|reference|syn|70|70": 18.546,
+"projection|kl|reference|syn|80|10": 21.371,
+"projection|kl|reference|syn|80|80": 22.161,
+"projection|kl|reference|syn|90|10": 23.6055,
+"projection|kl|reference|syn|90|90": 24.171,
+"projection|l1|cplex|bench|blackjack|0": 1309.656,
+"projection|l1|cplex|bench|capacity50|0": 443.922,
+"projection|l1|cplex|bench|chain10|0": 346.525,
+"projection|l1|cplex|bench|cliffwalking|0": 433.0875,
+"projection|l1|cplex|bench|forest50|0": 455.284,
+"projection|l1|cplex|bench|frozenlake4x4|0": 302.7095,
+"projection|l1|cplex|bench|frozenlake8x8|0": 476.9805,
+"projection|l1|cplex|bench|gridworld25|0": 363.0415,
+"projection|l1|cplex|bench|inventory50|0": 458.82849999999996,
+"projection|l1|cplex|bench|machine20|0": 279.5195,
+"projection|l1|cplex|bench|openspiel_grid16|0": 279.894,
+"projection|l1|cplex|bench|perishable50|0": 480.154,
+"projection|l1|cplex|bench|riverswim20|0": 320.654,
+"projection|l1|cplex|bench|riverswim6|0": 296.9985,
+"projection|l1|cplex|bench|taxi|0": 1661.106,
+"projection|l1|cplex|syn|100|10": 893.8395,
+"projection|l1|cplex|syn|100|100": 916.9412500000001,
+"projection|l1|cplex|syn|10|10": 305.51275,
+"projection|l1|cplex|syn|20|10": 371.034,
+"projection|l1|cplex|syn|20|20": 366.8165,
+"projection|l1|cplex|syn|30|10": 422.43725,
+"projection|l1|cplex|syn|30|30": 404.91125,
+"projection|l1|cplex|syn|40|10": 485.80025,
+"projection|l1|cplex|syn|40|40": 464.58975,
+"projection|l1|cplex|syn|50|10": 548.289,
+"projection|l1|cplex|syn|50|50": 557.7829999999999,
+"projection|l1|cplex|syn|60|10": 614.1085,
+"projection|l1|cplex|syn|60|60": 605.0575,
+"projection|l1|cplex|syn|70|10": 657.3745,
+"projection|l1|cplex|syn|70|70": 689.56625,
+"projection|l1|cplex|syn|80|10": 767.4590000000001,
+"projection|l1|cplex|syn|80|80": 809.6275,
+"projection|l1|cplex|syn|90|10": 838.65825,
+"projection|l1|cplex|syn|90|90": 835.42275,
+"projection|l1|fast|bench|blackjack|0": 18.910999999999998,
+"projection|l1|fast|bench|capacity50|0": 1.96,
+"projection|l1|fast|bench|chain10|0": 0.61,
+"projection|l1|fast|bench|cliffwalking|0": 1.9295,
+"projection|l1|fast|bench|forest50|0": 2.08,
+"projection|l1|fast|bench|frozenlake4x4|0": 0.76,
+"projection|l1|fast|bench|frozenlake8x8|0": 2.64,
+"projection|l1|fast|bench|gridworld25|0": 1.27,
+"projection|l1|fast|bench|inventory50|0": 1.87,
+"projection|l1|fast|bench|machine20|0": 0.9299999999999999,
+"projection|l1|fast|bench|openspiel_grid16|0": 0.72,
+"projection|l1|fast|bench|perishable50|0": 1.81,
+"projection|l1|fast|bench|riverswim20|0": 0.9950000000000001,
+"projection|l1|fast|bench|riverswim6|0": 0.62,
+"projection|l1|fast|bench|taxi|0": 31.311,
+"projection|l1|fast|syn|100|10": 3.9299999999999997,
+"projection|l1|fast|syn|100|100": 3.97,
+"projection|l1|fast|syn|10|10": 0.595,
+"projection|l1|fast|syn|20|10": 1.015,
+"projection|l1|fast|syn|20|20": 0.9700000000000001,
+"projection|l1|fast|syn|30|10": 1.23275,
+"projection|l1|fast|syn|30|30": 1.1992500000000001,
+"projection|l1|fast|syn|40|10": 1.6199999999999999,
+"projection|l1|fast|syn|40|40": 1.5550000000000002,
+"projection|l1|fast|syn|50|10": 1.9,
+"projection|l1|fast|syn|50|50": 1.7254999999999998,
+"projection|l1|fast|syn|60|10": 2.245,
+"projection|l1|fast|syn|60|60": 2.0755,
+"projection|l1|fast|syn|70|10": 2.76525,
+"projection|l1|fast|syn|70|70": 2.6155,
+"projection|l1|fast|syn|80|10": 3.13075,
+"projection|l1|fast|syn|80|80": 3.07,
+"projection|l1|fast|syn|90|10": 3.49525,
+"projection|l1|fast|syn|90|90": 3.4699999999999998,
+"projection|l1|gurobi|bench|blackjack|0": 2101.1875,
+"projection|l1|gurobi|bench|capacity50|0": 432.967,
+"projection|l1|gurobi|bench|chain10|0": 228.622,
+"projection|l1|gurobi|bench|cliffwalking|0": 442.1325,
+"projection|l1|gurobi|bench|forest50|0": 458.01,
+"projection|l1|gurobi|bench|frozenlake4x4|0": 233.04199999999997,
+"projection|l1|gurobi|bench|frozenlake8x8|0": 549.988,
+"projection|l1|gurobi|bench|gridworld25|0": 288.46450000000004,
+"projection|l1|gurobi|bench|inventory50|0": 448.644,
+"projection|l1|gurobi|bench|machine20|0": 210.7765,
+"projection|l1|gurobi|bench|openspiel_grid16|0": 195.781,
+"projection|l1|gurobi|bench|perishable50|0": 465.3885,
+"projection|l1|gurobi|bench|riverswim20|0": 278.85299999999995,
+"projection|l1|gurobi|bench|riverswim6|0": 182.685,
+"projection|l1|gurobi|bench|taxi|0": 2974.0860000000002,
+"projection|l1|gurobi|syn|100|10": 975.8175,
+"projection|l1|gurobi|syn|100|100": 987.3882500000001,
+"projection|l1|gurobi|syn|10|10": 203.93400000000003,
+"projection|l1|gurobi|syn|20|10": 293.41225000000003,
+"projection|l1|gurobi|syn|20|20": 287.47625000000005,
+"projection|l1|gurobi|syn|30|10": 392.9955,
+"projection|l1|gurobi|syn|30|30": 367.33575,
+"projection|l1|gurobi|syn|40|10": 450.78925000000004,
+"projection|l1|gurobi|syn|40|40": 453.9345,
+"projection|l1|gurobi|syn|50|10": 544.53925,
+"projection|l1|gurobi|syn|50|50": 560.2752499999999,
+"projection|l1|gurobi|syn|60|10": 629.3887500000001,
+"projection|l1|gurobi|syn|60|60": 619.1575,
+"projection|l1|gurobi|syn|70|10": 694.4802500000001,
+"projection|l1|gurobi|syn|70|70": 721.9905,
+"projection|l1|gurobi|syn|80|10": 813.60825,
+"projection|l1|gurobi|syn|80|80": 864.21375,
+"projection|l1|gurobi|syn|90|10": 895.94925,
+"projection|l1|gurobi|syn|90|90": 902.0375,
+"projection|l1|mosek|bench|blackjack|0": 2255.992,
+"projection|l1|mosek|bench|capacity50|0": 905.3299999999999,
+"projection|l1|mosek|bench|chain10|0": 759.4475,
+"projection|l1|mosek|bench|cliffwalking|0": 866.3855000000001,
+"projection|l1|mosek|bench|forest50|0": 899.159,
+"projection|l1|mosek|bench|frozenlake4x4|0": 675.091,
+"projection|l1|mosek|bench|frozenlake8x8|0": 995.9165,
+"projection|l1|mosek|bench|gridworld25|0": 741.778,
+"projection|l1|mosek|bench|inventory50|0": 940.9735000000001,
+"projection|l1|mosek|bench|machine20|0": 592.3644999999999,
+"projection|l1|mosek|bench|openspiel_grid16|0": 573.0035,
+"projection|l1|mosek|bench|perishable50|0": 978.183,
+"projection|l1|mosek|bench|riverswim20|0": 894.0005,
+"projection|l1|mosek|bench|riverswim6|0": 627.383,
+"projection|l1|mosek|bench|taxi|0": 3089.6594999999998,
+"projection|l1|mosek|syn|100|10": 1901.7635,
+"projection|l1|mosek|syn|100|100": 2011.4127500000002,
+"projection|l1|mosek|syn|10|10": 688.72225,
+"projection|l1|mosek|syn|20|10": 843.031,
+"projection|l1|mosek|syn|20|20": 806.7445,
+"projection|l1|mosek|syn|30|10": 998.8475000000001,
+"projection|l1|mosek|syn|30|30": 945.5192499999999,
+"projection|l1|mosek|syn|40|10": 1067.82275,
+"projection|l1|mosek|syn|40|40": 1100.717,
+"projection|l1|mosek|syn|50|10": 1225.7865,
+"projection|l1|mosek|syn|50|50": 1265.59625,
+"projection|l1|mosek|syn|60|10": 1424.7275,
+"projection|l1|mosek|syn|60|60": 1336.326,
+"projection|l1|mosek|syn|70|10": 1449.08275,
+"projection|l1|mosek|syn|70|70": 1581.9027500000002,
+"projection|l1|mosek|syn|80|10": 1646.71675,
+"projection|l1|mosek|syn|80|80": 1767.433,
+"projection|l1|mosek|syn|90|10": 1846.00475,
+"projection|l1|mosek|syn|90|90": 1805.23525,
+"projection|l2|cplex|bench|blackjack|0": 957.0630000000001,
+"projection|l2|cplex|bench|capacity50|0": 339.50350000000003,
+"projection|l2|cplex|bench|chain10|0": 315.461,
+"projection|l2|cplex|bench|cliffwalking|0": 376.396,
+"projection|l2|cplex|bench|forest50|0": 384.3275,
+"projection|l2|cplex|bench|frozenlake4x4|0": 305.36400000000003,
+"projection|l2|cplex|bench|frozenlake8x8|0": 365.63750000000005,
+"projection|l2|cplex|bench|gridworld25|0": 329.9705,
+"projection|l2|cplex|bench|inventory50|0": 350.53049999999996,
+"projection|l2|cplex|bench|machine20|0": 283.63800000000003,
+"projection|l2|cplex|bench|openspiel_grid16|0": 260.5385,
+"projection|l2|cplex|bench|perishable50|0": 322.52049999999997,
+"projection|l2|cplex|bench|riverswim20|0": 324.09900000000005,
+"projection|l2|cplex|bench|riverswim6|0": 272.674,
+"projection|l2|cplex|bench|taxi|0": 1778.2089999999998,
+"projection|l2|cplex|syn|100|10": 493.1445,
+"projection|l2|cplex|syn|100|100": 505.28175,
+"projection|l2|cplex|syn|10|10": 286.31075,
+"projection|l2|cplex|syn|20|10": 291.7105,
+"projection|l2|cplex|syn|20|20": 284.30550000000005,
+"projection|l2|cplex|syn|30|10": 318.40175,
+"projection|l2|cplex|syn|30|30": 324.4235,
+"projection|l2|cplex|syn|40|10": 326.841,
+"projection|l2|cplex|syn|40|40": 323.34975,
+"projection|l2|cplex|syn|50|10": 365.47475,
+"projection|l2|cplex|syn|50|50": 377.021,
+"projection|l2|cplex|syn|60|10": 403.12975,
+"projection|l2|cplex|syn|60|60": 410.19625,
+"projection|l2|cplex|syn|70|10": 429.0775,
+"projection|l2|cplex|syn|70|70": 430.2365,
+"projection|l2|cplex|syn|80|10": 433.41525,
+"projection|l2|cplex|syn|80|80": 437.8715,
+"projection|l2|cplex|syn|90|10": 462.15600000000006,
+"projection|l2|cplex|syn|90|90": 468.68575,
+"projection|l2|fast|bench|blackjack|0": 23.2055,
+"projection|l2|fast|bench|capacity50|0": 2.83,
+"projection|l2|fast|bench|chain10|0": 0.72,
+"projection|l2|fast|bench|cliffwalking|0": 1.6500000000000001,
+"projection|l2|fast|bench|forest50|0": 1.6955,
+"projection|l2|fast|bench|frozenlake4x4|0": 0.9299999999999999,
+"projection|l2|fast|bench|frozenlake8x8|0": 2.7800000000000002,
+"projection|l2|fast|bench|gridworld25|0": 0.709,
+"projection|l2|fast|bench|inventory50|0": 2.79,
+"projection|l2|fast|bench|machine20|0": 0.7899999999999999,
+"projection|l2|fast|bench|openspiel_grid16|0": 0.855,
+"projection|l2|fast|bench|perishable50|0": 2.69,
+"projection|l2|fast|bench|riverswim20|0": 1.0,
+"projection|l2|fast|bench|riverswim6|0": 0.7,
+"projection|l2|fast|bench|taxi|0": 29.271,
+"projection|l2|fast|syn|100|10": 9.670749999999998,
+"projection|l2|fast|syn|100|100": 9.500499999999999,
+"projection|l2|fast|syn|10|10": 0.68525,
+"projection|l2|fast|syn|20|10": 1.23,
+"projection|l2|fast|syn|20|20": 1.0899999999999999,
+"projection|l2|fast|syn|30|10": 1.6752500000000001,
+"projection|l2|fast|syn|30|30": 1.60525,
+"projection|l2|fast|syn|40|10": 2.44,
+"projection|l2|fast|syn|40|40": 2.4299999999999997,
+"projection|l2|fast|syn|50|10": 3.47775,
+"projection|l2|fast|syn|50|50": 3.215,
+"projection|l2|fast|syn|60|10": 4.56025,
+"projection|l2|fast|syn|60|60": 4.4855,
+"projection|l2|fast|syn|70|10": 5.615,
+"projection|l2|fast|syn|70|70": 5.44,
+"projection|l2|fast|syn|80|10": 6.86,
+"projection|l2|fast|syn|80|80": 6.745,
+"projection|l2|fast|syn|90|10": 8.094999999999999,
+"projection|l2|fast|syn|90|90": 8.4155,
+"projection|l2|gurobi|bench|blackjack|0": 1110.367,
+"projection|l2|gurobi|bench|capacity50|0": 257.1865,
+"projection|l2|gurobi|bench|chain10|0": 170.00599999999997,
+"projection|l2|gurobi|bench|cliffwalking|0": 268.248,
+"projection|l2|gurobi|bench|forest50|0": 278.309,
+"projection|l2|gurobi|bench|frozenlake4x4|0": 174.6355,
+"projection|l2|gurobi|bench|frozenlake8x8|0": 286.59450000000004,
+"projection|l2|gurobi|bench|gridworld25|0": 203.626,
+"projection|l2|gurobi|bench|inventory50|0": 263.63800000000003,
+"projection|l2|gurobi|bench|machine20|0": 173.84,
+"projection|l2|gurobi|bench|openspiel_grid16|0": 146.56,
+"projection|l2|gurobi|bench|perishable50|0": 244.15800000000002,
+"projection|l2|gurobi|bench|riverswim20|0": 196.4055,
+"projection|l2|gurobi|bench|riverswim6|0": 133.23950000000002,
+"projection|l2|gurobi|bench|taxi|0": 1606.898,
+"projection|l2|gurobi|syn|100|10": 442.478,
+"projection|l2|gurobi|syn|100|100": 437.84749999999997,
+"projection|l2|gurobi|syn|10|10": 154.94225,
+"projection|l2|gurobi|syn|20|10": 183.36225000000002,
+"projection|l2|gurobi|syn|20|20": 177.8625,
+"projection|l2|gurobi|syn|30|10": 213.327,
+"projection|l2|gurobi|syn|30|30": 213.81975,
+"projection|l2|gurobi|syn|40|10": 232.93125,
+"projection|l2|gurobi|syn|40|40": 230.752,
+"projection|l2|gurobi|syn|50|10": 276.0085,
+"projection|l2|gurobi|syn|50|50": 283.83299999999997,
+"projection|l2|gurobi|syn|60|10": 316.86024999999995,
+"projection|l2|gurobi|syn|60|60": 318.8805,
+"projection|l2|gurobi|syn|70|10": 341.26,
+"projection|l2|gurobi|syn|70|70": 347.77525,
+"projection|l2|gurobi|syn|80|10": 364.3365,
+"projection|l2|gurobi|syn|80|80": 368.40575,
+"projection|l2|gurobi|syn|90|10": 402.2745,
+"projection|l2|gurobi|syn|90|90": 404.8415,
+"projection|l2|mosek|bench|blackjack|0": 2730.2585,
+"projection|l2|mosek|bench|capacity50|0": 891.9870000000001,
+"projection|l2|mosek|bench|chain10|0": 1803.3135000000002,
+"projection|l2|mosek|bench|cliffwalking|0": 1006.79,
+"projection|l2|mosek|bench|forest50|0": 1016.7724999999999,
+"projection|l2|mosek|bench|frozenlake4x4|0": 773.3389999999999,
+"projection|l2|mosek|bench|frozenlake8x8|0": 985.193,
+"projection|l2|mosek|bench|gridworld25|0": 850.107,
+"projection|l2|mosek|bench|inventory50|0": 912.012,
+"projection|l2|mosek|bench|machine20|0": 748.496,
+"projection|l2|mosek|bench|openspiel_grid16|0": 691.3879999999999,
+"projection|l2|mosek|bench|perishable50|0": 853.443,
+"projection|l2|mosek|bench|riverswim20|0": 827.3844999999999,
+"projection|l2|mosek|bench|riverswim6|0": 638.761,
+"projection|l2|mosek|bench|taxi|0": 4012.4210000000003,
+"projection|l2|mosek|syn|100|10": 1343.1795000000002,
+"projection|l2|mosek|syn|100|100": 1350.8065,
+"projection|l2|mosek|syn|10|10": 747.14525,
+"projection|l2|mosek|syn|20|10": 772.15375,
+"projection|l2|mosek|syn|20|20": 754.29375,
+"projection|l2|mosek|syn|30|10": 830.9735000000001,
+"projection|l2|mosek|syn|30|30": 834.5205000000001,
+"projection|l2|mosek|syn|40|10": 852.73825,
+"projection|l2|mosek|syn|40|40": 856.39125,
+"projection|l2|mosek|syn|50|10": 960.613,
+"projection|l2|mosek|syn|50|50": 1023.7752500000001,
+"projection|l2|mosek|syn|60|10": 1081.5035,
+"projection|l2|mosek|syn|60|60": 1084.079,
+"projection|l2|mosek|syn|70|10": 1111.7645,
+"projection|l2|mosek|syn|70|70": 1161.01175,
+"projection|l2|mosek|syn|80|10": 1211.3607499999998,
+"projection|l2|mosek|syn|80|80": 1195.8332500000001,
+"projection|l2|mosek|syn|90|10": 1271.681,
+"projection|l2|mosek|syn|90|90": 1276.4212499999999,
+"vi|burg|fast|bench|blackjack|0": [
+63.89897771,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|capacity50|0": [
+3.511298107,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|chain10|0": [
+0.066423421,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|cliffwalking|0": [
+4.3624797,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|forest50|0": [
+1.02773012,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|frozenlake4x4|0": [
+0.102323019,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|frozenlake8x8|0": [
+1.203938522,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|gridworld25|0": [
+0.59513863,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|inventory50|0": [
+1.987370508,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|machine20|0": [
+0.291122071,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|openspiel_grid16|0": [
+0.420345771,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|perishable50|0": [
+1.808890478,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|riverswim20|0": [
+0.132112184,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|riverswim6|0": [
+0.018885638,
+1,
+1,
+0
+],
+"vi|burg|fast|bench|taxi|0": [
+260.290778586,
+1,
+1,
+0
+],
+"vi|burg|fast|syn|100|10": [
+7.388179374,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|100|100": [
+13.315348394,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|10|10": [
+0.073276608,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|20|10": [
+0.27574766549999996,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|20|20": [
+0.32374157449999996,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|30|10": [
+0.6326379975,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|30|30": [
+0.7435299280000001,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|40|10": [
+1.059594958,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|40|40": [
+1.4424534425,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|50|10": [
+1.6457366119999999,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|50|50": [
+2.2807842305,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|60|10": [
+2.436140343,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|60|60": [
+3.62175812,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|70|10": [
+3.432512321,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|70|70": [
+5.5468617479999995,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|80|10": [
+4.510935221,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|80|80": [
+7.3912096290000004,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|90|10": [
+5.9579365005,
+10,
+10,
+0
+],
+"vi|burg|fast|syn|90|90": [
+10.420544476,
+10,
+10,
+0
+],
+"vi|burg|mosek|bench|blackjack|0": [
+null,
+0,
+1,
+0
+],
+"vi|burg|mosek|bench|capacity50|0": [
+974.72680102,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|chain10|0": [
+18.017056729,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|cliffwalking|0": [
+823.462253625,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|forest50|0": [
+315.562526159,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|frozenlake4x4|0": [
+41.953374383,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|frozenlake8x8|0": [
+343.104945456,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|gridworld25|0": [
+195.980014406,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|inventory50|0": [
+838.03182922,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|machine20|0": [
+73.056947971,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|openspiel_grid16|0": [
+136.191681502,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|perishable50|0": [
+725.504105936,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|riverswim20|0": [
+21.763528076,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|riverswim6|0": [
+4.634651819,
+1,
+1,
+0
+],
+"vi|burg|mosek|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|burg|mosek|syn|100|10": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|100|100": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|10|10": [
+57.2281251,
+10,
+10,
+0
+],
+"vi|burg|mosek|syn|20|10": [
+225.404124709,
+10,
+10,
+0
+],
+"vi|burg|mosek|syn|20|20": [
+490.402581365,
+3,
+10,
+0
+],
+"vi|burg|mosek|syn|30|10": [
+456.90254390250004,
+10,
+10,
+0
+],
+"vi|burg|mosek|syn|30|30": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|40|10": [
+796.562231426,
+9,
+10,
+0
+],
+"vi|burg|mosek|syn|40|40": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|50|10": [
+1326.25866314,
+9,
+10,
+0
+],
+"vi|burg|mosek|syn|50|50": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|60|10": [
+1880.07278959,
+8,
+10,
+0
+],
+"vi|burg|mosek|syn|60|60": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|70|10": [
+2860.488574001,
+7,
+10,
+0
+],
+"vi|burg|mosek|syn|70|70": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|80|10": [
+3385.871698713,
+3,
+10,
+0
+],
+"vi|burg|mosek|syn|80|80": [
+null,
+0,
+10,
+0
+],
+"vi|burg|mosek|syn|90|10": [
+4197.101969355,
+1,
+10,
+0
+],
+"vi|burg|mosek|syn|90|90": [
+null,
+0,
+10,
+0
+],
+"vi|burg|reference|bench|blackjack|0": [
+777.61347675,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|capacity50|0": [
+37.501524336,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|chain10|0": [
+0.778897273,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|cliffwalking|0": [
+54.155718341,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|forest50|0": [
+14.579065512,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|frozenlake4x4|0": [
+2.372521437,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|frozenlake8x8|0": [
+39.477128944,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|gridworld25|0": [
+6.076077147,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|inventory50|0": [
+21.66538676,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|machine20|0": [
+3.175516911,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|openspiel_grid16|0": [
+4.166376007,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|perishable50|0": [
+19.78338664,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|riverswim20|0": [
+2.73146992,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|riverswim6|0": [
+0.337639054,
+1,
+1,
+0
+],
+"vi|burg|reference|bench|taxi|0": [
+2697.647710461,
+1,
+1,
+0
+],
+"vi|burg|reference|syn|100|10": [
+81.14347155249999,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|100|100": [
+131.4587554835,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|10|10": [
+0.7810992615000001,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|20|10": [
+2.9177884115,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|20|20": [
+3.1033641725,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|30|10": [
+6.9927226655000005,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|30|30": [
+7.626115025,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|40|10": [
+12.008182299,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|40|40": [
+14.7671710045,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|50|10": [
+18.6360173215,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|50|50": [
+23.7071749345,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|60|10": [
+27.750876370999997,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|60|60": [
+38.143642607000004,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|70|10": [
+39.3353652545,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|70|70": [
+56.329149237500005,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|80|10": [
+50.486564125,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|80|80": [
+73.6686582735,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|90|10": [
+67.4518570415,
+10,
+10,
+0
+],
+"vi|burg|reference|syn|90|90": [
+100.850585363,
+10,
+10,
+0
+],
+"vi|kl|fast|bench|blackjack|0": [
+286.75286731,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|capacity50|0": [
+15.955783558,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|chain10|0": [
+0.233728996,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|cliffwalking|0": [
+23.225639618,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|forest50|0": [
+3.073653289,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|frozenlake4x4|0": [
+0.416348546,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|frozenlake8x8|0": [
+6.266793431,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|gridworld25|0": [
+2.178038006,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|inventory50|0": [
+8.886103577,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|machine20|0": [
+1.000471529,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|openspiel_grid16|0": [
+1.855073384,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|perishable50|0": [
+8.261737073,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|riverswim20|0": [
+0.556870074,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|riverswim6|0": [
+0.076448994,
+1,
+1,
+0
+],
+"vi|kl|fast|bench|taxi|0": [
+1230.729617247,
+1,
+1,
+0
+],
+"vi|kl|fast|syn|100|10": [
+34.210661972500006,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|100|100": [
+53.9506523585,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|10|10": [
+0.2998231935,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|20|10": [
+1.156130583,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|20|20": [
+1.2696187719999998,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|30|10": [
+2.7892141475,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|30|30": [
+3.1390818165,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|40|10": [
+4.785491451,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|40|40": [
+6.425913657,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|50|10": [
+7.6485105235,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|50|50": [
+10.0853129265,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|60|10": [
+10.871571064000001,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|60|60": [
+15.009907306,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|70|10": [
+16.0093133205,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|70|70": [
+22.387587277999998,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|80|10": [
+21.3238547985,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|80|80": [
+31.429643473,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|90|10": [
+25.786724091,
+10,
+10,
+0
+],
+"vi|kl|fast|syn|90|90": [
+43.1719789495,
+10,
+10,
+0
+],
+"vi|kl|fom|bench|blackjack|0": [
+5866.008878109,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|capacity50|0": [
+2536.473921992,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|chain10|0": [
+0.749143565,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|cliffwalking|0": [
+34.225978665,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|forest50|0": [
+83.202936624,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|frozenlake4x4|0": [
+152.572919827,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|frozenlake8x8|0": [
+2876.830035296,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|gridworld25|0": [
+71.242177758,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|inventory50|0": [
+1785.111062603,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|machine20|0": [
+21.038248853,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|openspiel_grid16|0": [
+76.768976155,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|perishable50|0": [
+2096.832530513,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|riverswim20|0": [
+45.281815778,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|riverswim6|0": [
+0.809551422,
+1,
+1,
+0
+],
+"vi|kl|fom|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|kl|fom|syn|100|10": [
+14307.5166487835,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|100|100": [
+null,
+0,
+10,
+0
+],
+"vi|kl|fom|syn|10|10": [
+70.283890965,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|20|10": [
+348.8718380245,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|20|20": [
+1265.2741226475,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|30|10": [
+844.4250634955,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|30|30": [
+8115.0722793,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|40|10": [
+1725.4539176520002,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|40|40": [
+27683.5776387665,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|50|10": [
+2976.891762657,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|50|50": [
+67466.3174100475,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|60|10": [
+4428.2245192355,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|60|60": [
+null,
+0,
+10,
+0
+],
+"vi|kl|fom|syn|70|10": [
+6791.1210296730005,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|70|70": [
+null,
+0,
+10,
+0
+],
+"vi|kl|fom|syn|80|10": [
+9249.9008593445,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|80|80": [
+null,
+0,
+10,
+0
+],
+"vi|kl|fom|syn|90|10": [
+11853.478381750501,
+10,
+10,
+0
+],
+"vi|kl|fom|syn|90|90": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|bench|blackjack|0": [
+28963.906265117,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|capacity50|0": [
+1368.160790205,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|chain10|0": [
+18.979254207,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|cliffwalking|0": [
+881.85092031,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|forest50|0": [
+315.413668712,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|frozenlake4x4|0": [
+38.265164826,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|frozenlake8x8|0": [
+395.625231831,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|gridworld25|0": [
+158.085788748,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|inventory50|0": [
+1240.970610653,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|machine20|0": [
+67.122630669,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|openspiel_grid16|0": [
+161.881943126,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|perishable50|0": [
+1163.169489444,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|riverswim20|0": [
+25.621455788,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|riverswim6|0": [
+4.714187324,
+1,
+1,
+0
+],
+"vi|kl|mosek|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|kl|mosek|syn|100|10": [
+12668.231062481,
+9,
+10,
+0
+],
+"vi|kl|mosek|syn|100|100": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|10|10": [
+90.05848049100001,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|20|10": [
+358.739506485,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|20|20": [
+858.8627096729999,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|30|10": [
+872.7916472145,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|30|30": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|40|10": [
+1575.036940178,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|40|40": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|50|10": [
+2595.4446623095,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|50|50": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|60|10": [
+3879.326157953,
+10,
+10,
+0
+],
+"vi|kl|mosek|syn|60|60": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|70|10": [
+5687.870467677,
+9,
+10,
+0
+],
+"vi|kl|mosek|syn|70|70": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|80|10": [
+7808.310262952,
+7,
+10,
+0
+],
+"vi|kl|mosek|syn|80|80": [
+null,
+0,
+10,
+0
+],
+"vi|kl|mosek|syn|90|10": [
+10385.887519727,
+7,
+10,
+0
+],
+"vi|kl|mosek|syn|90|90": [
+null,
+0,
+10,
+0
+],
+"vi|kl|reference|bench|blackjack|0": [
+1597.396403463,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|capacity50|0": [
+67.414053345,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|chain10|0": [
+1.1247485,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|cliffwalking|0": [
+95.921746137,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|forest50|0": [
+14.681210246,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|frozenlake4x4|0": [
+3.875579036,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|frozenlake8x8|0": [
+73.821255069,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|gridworld25|0": [
+10.295264844,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|inventory50|0": [
+38.130853682,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|machine20|0": [
+4.62076467,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|openspiel_grid16|0": [
+6.775374595,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|perishable50|0": [
+33.133902195,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|riverswim20|0": [
+4.889277451,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|riverswim6|0": [
+0.507394783,
+1,
+1,
+0
+],
+"vi|kl|reference|bench|taxi|0": [
+4703.579505018,
+1,
+1,
+0
+],
+"vi|kl|reference|syn|100|10": [
+168.8467129485,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|100|100": [
+252.28415454499998,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|10|10": [
+1.1751093620000002,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|20|10": [
+5.073255863,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|20|20": [
+5.307150591,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|30|10": [
+13.039894126,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|30|30": [
+14.352160447,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|40|10": [
+22.305979191,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|40|40": [
+28.262882852,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|50|10": [
+35.477856386,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|50|50": [
+45.061532338999996,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|60|10": [
+54.294054720000005,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|60|60": [
+73.23232949550001,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|70|10": [
+76.62923619349999,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|70|70": [
+106.756687368,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|80|10": [
+104.40061675850001,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|80|80": [
+145.9033716905,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|90|10": [
+135.3668852225,
+10,
+10,
+0
+],
+"vi|kl|reference|syn|90|90": [
+204.270170673,
+10,
+10,
+0
+],
+"vi|l1|cplex|bench|blackjack|0": [
+2688.670035006,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|capacity50|0": [
+6.811024129,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|chain10|0": [
+3.726302807,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|cliffwalking|0": [
+78.991425707,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|forest50|0": [
+45.176950398,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|frozenlake4x4|0": [
+0.782445421,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|frozenlake8x8|0": [
+10.889925856,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|gridworld25|0": [
+23.517087158,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|inventory50|0": [
+144.021132649,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|machine20|0": [
+10.314346858,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|openspiel_grid16|0": [
+15.18537606,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|perishable50|0": [
+199.84085737,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|riverswim20|0": [
+3.30706724,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|riverswim6|0": [
+1.005149217,
+1,
+1,
+0
+],
+"vi|l1|cplex|bench|taxi|0": [
+9564.341036236,
+1,
+1,
+0
+],
+"vi|l1|cplex|syn|100|10": [
+1375.7259744675,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|100|100": [
+18793.9335647025,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|10|10": [
+10.745581882,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|20|10": [
+42.158435874,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|20|20": [
+74.86666866850001,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|30|10": [
+96.2950830175,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|30|30": [
+268.74318276350004,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|40|10": [
+174.854115712,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|40|40": [
+653.375038689,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|50|10": [
+309.373871889,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|50|50": [
+1427.6654424995,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|60|10": [
+439.4319203635,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|60|60": [
+2404.4194009345,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|70|10": [
+630.558434317,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|70|70": [
+4135.594173346,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|80|10": [
+859.5387491575,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|80|80": [
+6852.992536972501,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|90|10": [
+1172.0854223679999,
+10,
+10,
+0
+],
+"vi|l1|cplex|syn|90|90": [
+12187.020745222,
+10,
+10,
+0
+],
+"vi|l1|fast|bench|blackjack|0": [
+5.4024756,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|capacity50|0": [
+0.013834994,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|chain10|0": [
+0.006546173,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|cliffwalking|0": [
+0.047480243,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|forest50|0": [
+0.071198598,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|frozenlake4x4|0": [
+0.001530767,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|frozenlake8x8|0": [
+0.024724515,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|gridworld25|0": [
+0.047752577,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|inventory50|0": [
+0.356059839,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|machine20|0": [
+0.006970217,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|openspiel_grid16|0": [
+0.012312362,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|perishable50|0": [
+0.329549513,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|riverswim20|0": [
+0.007100817,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|riverswim6|0": [
+0.001826773,
+1,
+1,
+0
+],
+"vi|l1|fast|bench|taxi|0": [
+48.028501726,
+1,
+1,
+0
+],
+"vi|l1|fast|syn|100|10": [
+7.077791332,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|100|100": [
+71.14348627550001,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|10|10": [
+0.036046972499999996,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|20|10": [
+0.20196639700000002,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|20|20": [
+0.430600694,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|30|10": [
+0.5122688255000001,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|30|30": [
+1.4621034285,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|40|10": [
+0.9378409155,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|40|40": [
+3.867258218,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|50|10": [
+1.504990602,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|50|50": [
+7.444950198,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|60|10": [
+2.3997930455,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|60|60": [
+13.5150184705,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|70|10": [
+3.1243351845,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|70|70": [
+22.9997757635,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|80|10": [
+4.3442552065,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|80|80": [
+34.580723247,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|90|10": [
+5.3736558975,
+10,
+10,
+0
+],
+"vi|l1|fast|syn|90|90": [
+49.908041812,
+10,
+10,
+0
+],
+"vi|l1|gurobi|bench|blackjack|0": [
+2217.753465507,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|capacity50|0": [
+6.467025633,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|chain10|0": [
+3.341802375,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|cliffwalking|0": [
+106.264970907,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|forest50|0": [
+42.111978632,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|frozenlake4x4|0": [
+0.743459728,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|frozenlake8x8|0": [
+9.973821736,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|gridworld25|0": [
+20.634488912,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|inventory50|0": [
+146.261124643,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|machine20|0": [
+8.008934946,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|openspiel_grid16|0": [
+5.150125872,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|perishable50|0": [
+144.750667666,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|riverswim20|0": [
+2.929981083,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|riverswim6|0": [
+0.541951123,
+1,
+1,
+0
+],
+"vi|l1|gurobi|bench|taxi|0": [
+11527.264849233,
+1,
+1,
+0
+],
+"vi|l1|gurobi|syn|100|10": [
+1142.4369385155,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|100|100": [
+34916.740161896,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|10|10": [
+11.151165808,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|20|10": [
+39.849151357,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|20|20": [
+83.81548793549999,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|30|10": [
+95.8084676855,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|30|30": [
+256.513517617,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|40|10": [
+165.226206113,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|40|40": [
+651.9025850955,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|50|10": [
+254.010068248,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|50|50": [
+1312.686282994,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|60|10": [
+375.2126413295,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|60|60": [
+2533.605141586,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|70|10": [
+551.4064776745,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|70|70": [
+5265.581018193,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|80|10": [
+733.2046266425,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|80|80": [
+9977.261491336001,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|90|10": [
+933.4565578615,
+10,
+10,
+0
+],
+"vi|l1|gurobi|syn|90|90": [
+19389.6853886275,
+10,
+10,
+0
+],
+"vi|l1|homotopy|bench|blackjack|0": [
+48.533876866,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|capacity50|0": [
+0.117821706,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|chain10|0": [
+0.011693253,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|cliffwalking|0": [
+0.193575908,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|forest50|0": [
+0.098063375,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|frozenlake4x4|0": [
+0.004435648,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|frozenlake8x8|0": [
+0.085492424,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|gridworld25|0": [
+0.060203091,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|inventory50|0": [
+2.763447876,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|machine20|0": [
+0.021518309,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|openspiel_grid16|0": [
+0.019631237,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|perishable50|0": [
+2.525352404,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|riverswim20|0": [
+0.01286832,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|riverswim6|0": [
+0.002053319,
+1,
+1,
+0
+],
+"vi|l1|homotopy|bench|taxi|0": [
+28.337330631,
+1,
+1,
+0
+],
+"vi|l1|homotopy|syn|100|10": [
+359.0448359765,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|100|100": [
+3813.479478923,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|10|10": [
+0.11545433399999999,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|20|10": [
+1.0636187659999998,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|20|20": [
+2.1796124755,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|30|10": [
+4.291812012,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|30|30": [
+12.9139559875,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|40|10": [
+11.5353747445,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|40|40": [
+45.766535109,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|50|10": [
+26.383962882,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|50|50": [
+128.43422676,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|60|10": [
+50.327922751,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|60|60": [
+333.54824588450003,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|70|10": [
+93.628065337,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|70|70": [
+652.808179561,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|80|10": [
+151.23541357250002,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|80|80": [
+1224.7686490745,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|90|10": [
+250.88353521099998,
+10,
+10,
+0
+],
+"vi|l1|homotopy|syn|90|90": [
+2200.6168542725,
+10,
+10,
+0
+],
+"vi|l1|mosek|bench|blackjack|0": [
+6097.118166469,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|capacity50|0": [
+18.080992524,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|chain10|0": [
+10.894706294,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|cliffwalking|0": [
+485.276832836,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|forest50|0": [
+109.306674488,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|frozenlake4x4|0": [
+3.089141056,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|frozenlake8x8|0": [
+46.619562431,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|gridworld25|0": [
+75.583843345,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|inventory50|0": [
+425.350180216,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|machine20|0": [
+30.575246501,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|openspiel_grid16|0": [
+23.630696186,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|perishable50|0": [
+486.968167461,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|riverswim20|0": [
+10.649540398,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|riverswim6|0": [
+2.111479614,
+1,
+1,
+0
+],
+"vi|l1|mosek|bench|taxi|0": [
+39193.405851871,
+1,
+1,
+0
+],
+"vi|l1|mosek|syn|100|10": [
+3213.9277574735,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|100|100": [
+36197.9216891135,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|10|10": [
+42.002333763500005,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|20|10": [
+149.3276737585,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|20|20": [
+273.0474213345,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|30|10": [
+313.199295482,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|30|30": [
+899.144652254,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|40|10": [
+509.2816223635,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|40|40": [
+2087.3807699465,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|50|10": [
+817.2894674985,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|50|50": [
+4047.460813001,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|60|10": [
+1176.4812262625,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|60|60": [
+7293.285234331,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|70|10": [
+1579.0232196064999,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|70|70": [
+11857.445830236,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|80|10": [
+2099.098735105,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|80|80": [
+17419.766818021002,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|90|10": [
+2692.4011285305,
+10,
+10,
+0
+],
+"vi|l1|mosek|syn|90|90": [
+26302.22605451,
+10,
+10,
+0
+],
+"vi|l1|reference|bench|blackjack|0": [
+7.1752053,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|capacity50|0": [
+0.013262021,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|chain10|0": [
+0.015324402,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|cliffwalking|0": [
+0.119247084,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|forest50|0": [
+0.133144457,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|frozenlake4x4|0": [
+0.00452687,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|frozenlake8x8|0": [
+0.070620716,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|gridworld25|0": [
+0.090032388,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|inventory50|0": [
+0.531641697,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|machine20|0": [
+0.016057354,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|openspiel_grid16|0": [
+0.041430375,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|perishable50|0": [
+0.545787062,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|riverswim20|0": [
+0.031435328,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|riverswim6|0": [
+0.006202319,
+1,
+1,
+0
+],
+"vi|l1|reference|bench|taxi|0": [
+52.581542334,
+1,
+1,
+0
+],
+"vi|l1|reference|syn|100|10": [
+10.705045409499998,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|100|100": [
+108.822128384,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|10|10": [
+0.10314058649999999,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|20|10": [
+0.2863061335,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|20|20": [
+0.5778650405,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|30|10": [
+0.86140902,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|30|30": [
+2.9767990175000003,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|40|10": [
+1.6274370894999999,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|40|40": [
+6.7390059985,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|50|10": [
+2.6109669915,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|50|50": [
+13.018720844,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|60|10": [
+3.9193317519999997,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|60|60": [
+23.1195161995,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|70|10": [
+5.349636517,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|70|70": [
+37.345678798,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|80|10": [
+7.0171361825,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|80|80": [
+54.74729634,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|90|10": [
+8.869917256499999,
+10,
+10,
+0
+],
+"vi|l1|reference|syn|90|90": [
+79.0920705415,
+10,
+10,
+0
+],
+"vi|l2|cplex|bench|blackjack|0": [
+7069.446632619,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|capacity50|0": [
+21127.998329655,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|chain10|0": [
+8.96520177,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|cliffwalking|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|cplex|bench|forest50|0": [
+134.139901877,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|frozenlake4x4|0": [
+1.216743942,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|frozenlake8x8|0": [
+14.03631569,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|gridworld25|0": [
+78.777630755,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|inventory50|0": [
+420.128838128,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|machine20|0": [
+32.578385344,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|openspiel_grid16|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|cplex|bench|perishable50|0": [
+372.95861817,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|riverswim20|0": [
+7.97636464,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|riverswim6|0": [
+1.529091983,
+1,
+1,
+0
+],
+"vi|l2|cplex|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|cplex|syn|100|10": [
+3136.5882635745,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|100|100": [
+null,
+0,
+10,
+0
+],
+"vi|l2|cplex|syn|10|10": [
+34.735374706,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|20|10": [
+141.208682187,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|20|20": [
+285.9814343675,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|30|10": [
+324.071822618,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|30|30": [
+1594.9028480235002,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|40|10": [
+544.9524998234999,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|40|40": [
+4158.3543175185005,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|50|10": [
+902.5788198289999,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|50|50": [
+11491.522870944,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|60|10": [
+1187.533954854,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|60|60": [
+22867.098082979,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|70|10": [
+1477.6475139995,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|70|70": [
+42850.6415786885,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|80|10": [
+1954.467863351,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|80|80": [
+69650.080896082,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|90|10": [
+2537.1517932345,
+10,
+10,
+0
+],
+"vi|l2|cplex|syn|90|90": [
+null,
+0,
+10,
+0
+],
+"vi|l2|fast|bench|blackjack|0": [
+64.567815048,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|capacity50|0": [
+0.042236602,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|chain10|0": [
+0.009717005,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|cliffwalking|0": [
+0.057253598,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|forest50|0": [
+0.071338543,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|frozenlake4x4|0": [
+0.001781651,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|frozenlake8x8|0": [
+0.032969648,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|gridworld25|0": [
+0.042708467,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|inventory50|0": [
+0.844046169,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|machine20|0": [
+0.010908078,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|openspiel_grid16|0": [
+0.015482436,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|perishable50|0": [
+0.691743501,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|riverswim20|0": [
+0.008395263,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|riverswim6|0": [
+0.002553455,
+1,
+1,
+0
+],
+"vi|l2|fast|bench|taxi|0": [
+80.954612679,
+1,
+1,
+0
+],
+"vi|l2|fast|syn|100|10": [
+14.019417601,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|100|100": [
+140.365554019,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|10|10": [
+0.0592133325,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|20|10": [
+0.31716907000000005,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|20|20": [
+0.610777732,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|30|10": [
+0.7733996565,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|30|30": [
+2.353882537,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|40|10": [
+1.4663379010000002,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|40|40": [
+6.025131,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|50|10": [
+2.557271916,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|50|50": [
+11.9397599185,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|60|10": [
+4.1619367865,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|60|60": [
+24.052402875,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|70|10": [
+5.904684089,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|70|70": [
+41.03202898,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|80|10": [
+8.1451064165,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|80|80": [
+63.485965807499994,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|90|10": [
+10.529939429999999,
+10,
+10,
+0
+],
+"vi|l2|fast|syn|90|90": [
+100.55338927150001,
+10,
+10,
+0
+],
+"vi|l2|fom|bench|blackjack|0": [
+6039.193078707,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|capacity50|0": [
+225.777497597,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|chain10|0": [
+0.871417223,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|cliffwalking|0": [
+5.460351508,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|forest50|0": [
+28.664124923,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|frozenlake4x4|0": [
+36.49728035,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|frozenlake8x8|0": [
+2771.044814466,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|gridworld25|0": [
+20.247843315,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|inventory50|0": [
+197.570374283,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|machine20|0": [
+13.223334521,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|openspiel_grid16|0": [
+11.499845857,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|perishable50|0": [
+535.564443362,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|riverswim20|0": [
+0.030428776,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|riverswim6|0": [
+2.916575947,
+1,
+1,
+0
+],
+"vi|l2|fom|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|fom|syn|100|10": [
+1584.0840638724999,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|100|100": [
+44777.5768120665,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|10|10": [
+8.804581772999999,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|20|10": [
+45.95926385,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|20|20": [
+143.293291873,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|30|10": [
+135.7958360515,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|30|30": [
+637.3183396955001,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|40|10": [
+245.3082602925,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|40|40": [
+1671.9173312399998,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|50|10": [
+430.1464993605,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|50|50": [
+3407.716516916,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|60|10": [
+556.7620473845,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|60|60": [
+6883.208919762001,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|70|10": [
+837.2626615765,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|70|70": [
+12855.1434616475,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|80|10": [
+1111.0215952459998,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|80|80": [
+23123.192552561,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|90|10": [
+1318.8227380855,
+10,
+10,
+0
+],
+"vi|l2|fom|syn|90|90": [
+35111.862471562505,
+10,
+10,
+0
+],
+"vi|l2|gurobi|bench|blackjack|0": [
+4854.973550353,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|capacity50|0": [
+10.087857025,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|chain10|0": [
+4.827813533,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|cliffwalking|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|gurobi|bench|forest50|0": [
+75.775499601,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|frozenlake4x4|0": [
+0.59736041,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|frozenlake8x8|0": [
+7.407420122,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|gridworld25|0": [
+36.811671229,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|inventory50|0": [
+224.661373521,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|machine20|0": [
+13.474572808,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|openspiel_grid16|0": [
+14.343516304,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|perishable50|0": [
+279.573405577,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|riverswim20|0": [
+3.182328539,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|riverswim6|0": [
+0.94630645,
+1,
+1,
+0
+],
+"vi|l2|gurobi|bench|taxi|0": [
+null,
+0,
+1,
+0
+],
+"vi|l2|gurobi|syn|100|10": [
+1328.0272539005,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|100|100": [
+14085.617939068,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|10|10": [
+18.7217132775,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|20|10": [
+63.6176149385,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|20|20": [
+116.55810382499999,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|30|10": [
+123.74878828,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|30|30": [
+381.7873439155,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|40|10": [
+221.378050265,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|40|40": [
+854.3382732225,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|50|10": [
+347.23616700649995,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|50|50": [
+1691.5300765309998,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|60|10": [
+466.358149759,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|60|60": [
+2990.5990000375,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|70|10": [
+633.5506052774999,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|70|70": [
+4671.7140213075,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|80|10": [
+836.476907044,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|80|80": [
+6924.3559226955,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|90|10": [
+1051.095529396,
+10,
+10,
+0
+],
+"vi|l2|gurobi|syn|90|90": [
+10149.567730632,
+10,
+10,
+0
+],
+"vi|l2|mosek|bench|blackjack|0": [
+2422.377803127,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|capacity50|0": [
+8.367702577,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|chain10|0": [
+10.144699072,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|cliffwalking|0": [
+153.185287707,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|forest50|0": [
+76.787579523,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|frozenlake4x4|0": [
+2.260647666,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|frozenlake8x8|0": [
+6.772118416,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|gridworld25|0": [
+48.231596574,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|inventory50|0": [
+240.070977493,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|machine20|0": [
+20.882560859,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|openspiel_grid16|0": [
+37.697290642,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|perishable50|0": [
+185.895436523,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|riverswim20|0": [
+6.050623702,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|riverswim6|0": [
+2.105668997,
+1,
+1,
+0
+],
+"vi|l2|mosek|bench|taxi|0": [
+20451.733525025,
+1,
+1,
+0
+],
+"vi|l2|mosek|syn|100|10": [
+1002.7871425585,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|100|100": [
+10739.0440862265,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|10|10": [
+25.0343272415,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|20|10": [
+67.55810317999999,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|20|20": [
+121.929527542,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|30|10": [
+134.790287957,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|30|30": [
+340.46903933199997,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|40|10": [
+190.9393061385,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|40|40": [
+692.8646919610001,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|50|10": [
+277.1074742265,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|50|50": [
+1410.819630834,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|60|10": [
+409.3472632595,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|60|60": [
+2461.9506791330004,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|70|10": [
+481.689144937,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|70|70": [
+3834.737663645,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|80|10": [
+670.1626396925001,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|80|80": [
+5590.097515957,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|90|10": [
+796.011822948,
+10,
+10,
+0
+],
+"vi|l2|mosek|syn|90|90": [
+7897.4705174089995,
+10,
+10,
+0
+],
+"vi|l2|reference|bench|blackjack|0": [
+128.925096678,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|capacity50|0": [
+0.050116959,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|chain10|0": [
+0.031897177,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|cliffwalking|0": [
+0.067140109,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|forest50|0": [
+0.142710733,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|frozenlake4x4|0": [
+0.007283287,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|frozenlake8x8|0": [
+0.192001094,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|gridworld25|0": [
+0.080402565,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|inventory50|0": [
+1.575863152,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|machine20|0": [
+0.022715924,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|openspiel_grid16|0": [
+0.04759039,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|perishable50|0": [
+1.361658908,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|riverswim20|0": [
+0.076120605,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|riverswim6|0": [
+0.011754253,
+1,
+1,
+0
+],
+"vi|l2|reference|bench|taxi|0": [
+115.511663319,
+1,
+1,
+0
+],
+"vi|l2|reference|syn|100|10": [
+53.485393371499995,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|100|100": [
+532.8692241445001,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|10|10": [
+0.24749656250000002,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|20|10": [
+1.376017848,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|20|20": [
+2.823074674,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|30|10": [
+3.287274449,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|30|30": [
+9.632955775,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|40|10": [
+6.3744663095,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|40|40": [
+25.189883143499998,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|50|10": [
+10.4511063635,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|50|50": [
+52.6577226395,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|60|10": [
+16.2097390495,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|60|60": [
+97.8169116145,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|70|10": [
+23.2212766945,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|70|70": [
+164.245865051,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|80|10": [
+31.3363748475,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|80|80": [
+255.1506075815,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|90|10": [
+42.4300323645,
+10,
+10,
+0
+],
+"vi|l2|reference|syn|90|90": [
+381.3551184095,
+10,
+10,
+0
+]
+}

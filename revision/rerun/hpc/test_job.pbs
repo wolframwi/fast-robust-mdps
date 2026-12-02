@@ -1,0 +1,27 @@
+#!/bin/bash
+#PBS -l select=1:ncpus=4:mem=16gb:cpu_type=rome
+#PBS -l walltime=01:00:00
+#PBS -N rerun_test
+#PBS -o /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/test_job.out
+#PBS -e /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/test_job.err
+set -u
+cd "$HOME/fast-robust-mdps-revision"
+export MOSEKLM_LICENSE_FILE=$HOME/mosek.lic GRB_LICENSE_FILE=$HOME/gurobi.lic
+export MKL_DEBUG_CPU_TYPE=5 MKL_ENABLE_INSTRUCTIONS=AVX2 OMP_NUM_THREADS=1
+echo "node: $(hostname)"; lscpu | grep "Model name"
+echo "missing libraries:"; ldd revision/rerun/cpp/rerun | grep -i "not found"
+echo "== test_fast"; ./revision/rerun/cpp/test_fast | tail -6
+B=revision/rerun/cpp/rerun; O=revision/rerun/hpc_smoke; mkdir -p $O
+inst=instances/synthetic/baseline/S=10/A=10/rep=1
+for m in reference fast cplex gurobi mosek homotopy; do
+  $B --experiment bellman --set l1 --method $m --instance $inst --amb $inst/moderate.amb --out $O/b_l1_$m 2> $O/b_l1_$m.err
+done
+for k in 1 2 3 4; do
+  $B --experiment bellman --set l2 --method gurobi --instance $inst --amb $inst/moderate.amb --out $O/g_par_$k 2> $O/g_par_$k.err &
+done
+wait
+$B --experiment vi --set l1 --method fast --instance $inst --amb $inst/moderate.amb --out $O/vi_l1_fast
+echo "== results"
+for f in $O/*.tsv; do echo "$(basename $f): $(awk -F'\t' 'NR>2 && $NF=="ok"' $f | wc -l) ok, median us $(awk -F'\t' 'NR>2 && $NF=="ok" {print $3}' $f | sort -g | awk '{a[NR]=$1} END {print a[int((NR+1)/2)]}')"; done
+cat $O/*.err | head -5
+grep -v "^#" $O/vi_l1_fast.summary

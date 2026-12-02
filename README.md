@@ -1,5 +1,9 @@
 # Fast Robust MDPs
 
+**Revised manuscript (2026):** the algorithms, experiment scripts and results of the revised
+manuscript are described in `README_REVISION.md`; the code of the first submission is tagged
+`submission-1`.
+
 This repository contains C++ implementations for robust Markov decision process
 (MDP) algorithms, including fast projection operators, robust Bellman updates,
 and value-iteration utilities. It also includes synthetic and benchmark

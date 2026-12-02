@@ -38,57 +38,41 @@ double find_root_bisect(int i,
                         const std::vector<double>& env_alpha,
                         const std::vector<double>& b,
                         const std::vector<double>& sigma) {
+  // Revision r1: the function h_i(alpha) = b_i alpha - sigma_i - min_j (b_j alpha + sigma_j) is
+  // convex with h_i(alpha) < 0 at the left end of the (trimmed) envelope, so the predicate
+  // "h_i >= 0 at the right end of envelope segment k" is monotone in k, and the root lies on the
+  // first segment where it holds. The previous version moved the wrong end of the search
+  // interval when b_i <= b_j on the probed segment (not triggered with unit weights).
   const int env_n = static_cast<int>(env_idx.size());
-  if (env_n == 1) {
-    int j = env_idx[0];
-    double denom = b[i] - b[j];
-    if (denom > 0.0) {
-      return (sigma[i] + sigma[j]) / denom;
+  auto right_ok = [&](int k) {
+    const int j = env_idx[k];
+    const double slope = b[i] - b[j];
+    if (k == env_n - 1) {
+      return slope > 0.0;
     }
-    return std::numeric_limits<double>::infinity();
-  }
-
-  int j1 = env_idx.front();
-  int jn = env_idx.back();
-  double alpha2 = env_alpha[1];
-  double alphan = env_alpha.back();
-  if (b[i] == b[jn]) {
-    return std::numeric_limits<double>::infinity();
-  }
-  double denom_last = b[i] - b[jn];
-  if (denom_last > 0.0 && denom_last * alphan <= sigma[i] + sigma[jn]) {
-    return (sigma[i] + sigma[jn]) / denom_last;
-  }
-  double denom_first = b[i] - b[j1];
-  if (denom_first > 0.0 && denom_first * alpha2 >= sigma[i] + sigma[j1]) {
-    return (sigma[i] + sigma[j1]) / denom_first;
-  }
-
-  int left = 1;
-  int right = env_n - 2;
+    return slope * env_alpha[k + 1] - sigma[i] - sigma[j] >= 0.0;
+  };
+  int left = 0;
+  int right = env_n - 1;
+  int found = -1;
   while (left <= right) {
-    int mid = left + (right - left) / 2;
-    int jm = env_idx[mid];
-    double denom = b[i] - b[jm];
-    if (denom <= 0.0) {
+    const int mid = left + (right - left) / 2;
+    if (right_ok(mid)) {
+      found = mid;
       right = mid - 1;
-      continue;
-    }
-    double lhs = denom * env_alpha[mid];
-    double rhs = sigma[i] + sigma[jm];
-    if (lhs > rhs) {
-      right = mid - 1;
-      continue;
-    }
-    double rhs_next = denom * env_alpha[mid + 1];
-    if (rhs_next < rhs) {
+    } else {
       left = mid + 1;
-      continue;
     }
-    return (sigma[i] + sigma[jm]) / denom;
   }
-
-  return std::numeric_limits<double>::infinity();
+  if (found < 0) {
+    return std::numeric_limits<double>::infinity();
+  }
+  const int j = env_idx[found];
+  const double denom = b[i] - b[j];
+  if (!(denom > 0.0)) {
+    return std::numeric_limits<double>::infinity();
+  }
+  return (sigma[i] + sigma[j]) / denom;
 }
 
 bool alpha_equal(double a, double b) {
@@ -316,7 +300,9 @@ ProjectionResult solve_impl(const ProjectionInput& input) {
   }
 
   double slope = grad_f1 - grad_f2;
-  if (slope > 0.0) {
+  // At beta = min(b), the slope at infinity vanishes; allow for rounding (revision r1).
+  const double slope_scale = std::max(1.0, std::max(std::abs(input.beta), std::abs(baseline)));
+  if (slope > 1e-12 * slope_scale) {
     throw std::runtime_error("fast_l1: unexpected positive slope at infinity");
   }
 

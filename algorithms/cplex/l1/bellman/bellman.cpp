@@ -22,19 +22,24 @@ double solve_bellman_state(const BellmanInput& input, ::IloEnv& env) {
     throw std::runtime_error("cplex_l1_bellman: sigma has wrong size");
   }
 
+  // Revision r1: build each model in its own Concert environment and end it after the
+  // solve. The original code created all objects in the shared environment `env` and never
+  // ended them, so memory grew with every call (and CPLEX slowed down over long runs).
+  (void)env;
+  IloEnv lenv;
   try {
-    IloModel model(env);
-    IloNumVar t(env, -IloInfinity, IloInfinity);
+    IloModel model(lenv);
+    IloNumVar t(lenv, -IloInfinity, IloInfinity);
 
-    IloArray<IloNumVarArray> p(env, A);
-    IloArray<IloNumVarArray> y(env, A);
+    IloArray<IloNumVarArray> p(lenv, A);
+    IloArray<IloNumVarArray> y(lenv, A);
     for (int a = 0; a < A; ++a) {
-      p[a] = IloNumVarArray(env, S, 0.0, 1.0);
-      y[a] = IloNumVarArray(env, S, 0.0, IloInfinity);
+      p[a] = IloNumVarArray(lenv, S, 0.0, 1.0);
+      y[a] = IloNumVarArray(lenv, S, 0.0, IloInfinity);
     }
 
     for (int a = 0; a < A; ++a) {
-      IloExpr sum_p(env);
+      IloExpr sum_p(lenv);
       for (int sp = 0; sp < S; ++sp) {
         sum_p += p[a][sp];
       }
@@ -43,7 +48,7 @@ double solve_bellman_state(const BellmanInput& input, ::IloEnv& env) {
     }
 
     for (int a = 0; a < A; ++a) {
-      IloExpr lhs(env);
+      IloExpr lhs(lenv);
       for (int sp = 0; sp < S; ++sp) {
         double z = input.rewards[a * S + sp] + input.discount * input.v[sp];
         lhs += p[a][sp] * z;
@@ -52,7 +57,7 @@ double solve_bellman_state(const BellmanInput& input, ::IloEnv& env) {
       lhs.end();
     }
 
-    IloExpr budget(env);
+    IloExpr budget(lenv);
     for (int a = 0; a < A; ++a) {
       for (int sp = 0; sp < S; ++sp) {
         double pbar = input.transitions[a * S + sp];
@@ -65,18 +70,20 @@ double solve_bellman_state(const BellmanInput& input, ::IloEnv& env) {
     model.add(budget <= input.kappa);
     budget.end();
 
-    model.add(IloMinimize(env, t));
+    model.add(IloMinimize(lenv, t));
 
     IloCplex cplex(model);
-    cplex.setOut(env.getNullStream());
+    cplex.setOut(lenv.getNullStream());
     cplex.setParam(IloCplex::Param::Threads, 1);
     if (!cplex.solve()) {
       throw std::runtime_error("CPLEX failed to solve L1 Bellman");
     }
 
     double result = cplex.getObjValue();
+    lenv.end();
     return result;
   } catch (...) {
+    lenv.end();
     throw;
   }
 }

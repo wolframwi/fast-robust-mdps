@@ -1,0 +1,10 @@
+# build products
+**/cpp/run_outer_bellman
+**/cpp/check_multipliers
+# large raw results are committed as compressed archives instead
+newton_outer_search/results/A/raw_A.csv
+newton_outer_search/results/B/raw/
+newton_outer_search/results/B/raw_run1_codetol_reference/
+newton_outer_search/results/B/vcache/
+newton_outer_search/results/B/jobs.txt
+newton_outer_search/results_B_run*.log
