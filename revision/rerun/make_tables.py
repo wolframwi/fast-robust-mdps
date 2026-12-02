@@ -72,25 +72,25 @@ def table(exp, cols, scale, name):
         fh.write("\n".join(lines) + "\n")
 
 
-def sci(x):
+def sci(x, digits=2):
     if x is None or (isinstance(x, float) and math.isnan(x)):
         return "---"
     if x == 0:
         return "0"
     e = int(math.floor(math.log10(abs(x))))
     mant = x / 10 ** e
-    if round(mant, 1) >= 10:
+    if round(mant, digits - 1) >= 10:
         mant, e = mant / 10, e + 1
     if e == 0:
-        return "$%.1f$" % mant
-    return "$%.1f \\cdot 10^{%d}$" % (mant, e)
+        return "$%.*f$" % (digits - 1, mant)
+    return "$%.*f \\cdot 10^{%d}$" % (digits - 1, mant, e)
 
 
 def accuracy_table(name):
     """Maximum absolute deviation from the reference values, per set and method."""
     rows = [("l1", m) for m in ("fast", "cplex", "gurobi", "mosek", "homotopy")]
-    rows += [("l2", m) for m in ("fast", "cplex", "gurobi", "mosek")]
-    rows += [("kl", m) for m in ("fast", "mosek")] + [("burg", m) for m in ("fast", "mosek")]
+    rows += [("l2", m) for m in ("fast", "cplex", "gurobi", "mosek", "fom")]
+    rows += [("kl", m) for m in ("fast", "mosek", "fom")] + [("burg", m) for m in ("fast", "mosek")]
     lines = ["Ambiguity set & Method & Projection & Residual & Bellman update & Value iteration "
              "\\\\", "\\hline"]
     prev = None
@@ -108,10 +108,11 @@ def accuracy_table(name):
                 measured = m in ("cplex", "gurobi", "mosek") or (s == "l2" and m == "fast")
                 cells.append(sci(max(v[3], 0.0)) if (v and measured) else "")
         a = D["accuracy"].get("%s|%s" % (s, m))
-        cells.append(sci(a["max"]) if a else "")
+        cells.append(sci(a["max"], 3) if a else "")  # three digits: 0.0099 vs 0.0102
         setname = {"l1": "$\\ell_1$-norm", "l2": "$\\ell_2$-norm", "kl": "KL divergence",
                    "burg": "Burg entropy"}[s] if s != prev else ""
-        lines.append("%s & %s & %s \\\\" % (setname, METHOD_NAME[m], " & ".join(cells)))
+        mname = "First-order" if m == "fom" else METHOD_NAME[m]
+        lines.append("%s & %s & %s \\\\" % (setname, mname, " & ".join(cells)))
         prev = s
     lines[-1] += " \\hline \\hline"
     with open(os.path.join(OUT, name), "w") as fh:
