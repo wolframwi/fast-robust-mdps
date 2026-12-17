@@ -1,6 +1,6 @@
 # Manuscript coverage
 
-The reference is the revised manuscript *Efficient Algorithms for Robust Markov Decision Processes with s-Rectangular Ambiguity Sets*. The SHA-256 digest of the audited `main.tex` is `7808f6fb5de800d1ef40b7b114c2ebeb256ba8dcf268e4b382ec1626283dec7f`. The table follows the order in which its 22 numbered results first appear. Theorem 3 has a one-state exception.
+The reference is the revised manuscript *Efficient Algorithms for Robust Markov Decision Processes with s-Rectangular Ambiguity Sets* of 17 December 2026. The Lean statements were first compared with the version of 3 December 2026 (SHA-256 digest of `main.tex`: `7808f6fb5de800d1ef40b7b114c2ebeb256ba8dcf268e4b382ec1626283dec7f`) and again with the version of 17 December 2026. The table follows the order in which the 22 numbered results first appear. Section 3 of the manuscript assumes S ≥ 2, the case in which Theorem 3 and its Lean statement agree; the note on [edge cases](AlgorithmFindings.md) treats S = 1.
 
 The Lean definitions start with finite state and action sets. A row belongs to the probability simplex, and its payoff vector is the paper’s reward plus discounted continuation value. An infeasible projection has cost `⊤`. The robust value uses the paper’s original order of play, with nature minimizing the expected return of a randomized action. These definitions appear in [Reduction.lean](RobustMDP/Reduction.lean).
 
@@ -31,7 +31,7 @@ The Lean definitions start with finite state and action sets. A row belongs to t
 
 ## Verification record
 
-On 3 December 2026, `lake build` and `lake env lean Audit.lean` both exited successfully with Lean 4.30.0. The kernel replay covered 2,382 local declarations across 64 proof modules, including 1,398 theorem declarations. That count includes auxiliary theorems Lean generates. The transitive axiom audit found only `propext`, `Classical.choice` and `Quot.sound`. All 22 TeX labels in the table were checked against the reference manuscript.
+On 3 December 2026, `lake build` and `lake env lean Audit.lean` both exited successfully with Lean 4.30.0. The kernel replay covered 2,382 local declarations across 64 proof modules, including 1,398 theorem declarations. That count includes auxiliary theorems Lean generates. The transitive axiom audit found only `propext`, `Classical.choice` and `Quot.sound`. All 22 TeX labels in the table were checked against the manuscript of 3 December 2026, and on 17 December 2026 again against the manuscript of that date.
 
 ## Complexity and scope
 
@@ -39,7 +39,7 @@ The work bounds use the manuscript’s arithmetic model. An indexed state or coe
 
 For KL and Burg, [all_states](RobustMDP/DivergenceUpdate.lean) combines actual inner projection bounds and multipliers with the outer search. It uses the [strict slack at every tested cap](RobustMDP/QuerySlack.lean) and permits sparse nominal transitions.
 
-The inner bisection counts use a natural-number ceiling. With initial scale C and positive tolerance δ, a final certificate evaluation and the midpoint tests take at most 1 + max(0, ⌈log₂(C/δ)⌉) passes when C > 0. The count is one pass for C = 0. In particular, when all nominal transitions are deterministic, the smallest positive probability is one and the literal KL formula in Table 1 contains log(0). The checked algorithm then needs zero inner halvings. Theorem 6’s below-nominal and positive-slack conditions exclude this case.
+The inner bisection counts use a natural-number ceiling. With initial scale C and positive tolerance δ, a final certificate evaluation and the midpoint tests take at most 1 + max(0, ⌈log₂(C/δ)⌉) passes when C > 0. The count is one pass for C = 0. In particular, when all nominal transitions are deterministic, the smallest positive probability is one, and the KL formula in Table 1 stays finite because the manuscript reads log x as log(2 + x) in complexity bounds. The checked algorithm then needs zero inner halvings. Theorem 6’s below-nominal and positive-slack conditions exclude this case.
 
 Remark 1’s monotone convex aggregate has its own [reduction theorem](RobustMDP/GeneralBudget.lean). Remark 4’s two examples, including the growth in log(1/P) and the inverse dependence on the payoff slack, are formalized in [KLTightness.lean](RobustMDP/KLTightness.lean). Remarks 2, 3 and 5 discuss alternative algorithms or future work. The inventory covers the manuscript’s proofs, with cited background theorems used through mathlib or identified as hypotheses. The numerical tables and external solvers lie outside this inventory.
 
