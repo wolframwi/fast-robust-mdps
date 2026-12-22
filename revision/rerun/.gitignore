@@ -1,4 +1,5 @@
 results/
+manifests/
 smoke/
 cpp/obj/
 cpp/rerun
