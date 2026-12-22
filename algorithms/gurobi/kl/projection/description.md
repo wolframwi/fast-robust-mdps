@@ -13,6 +13,8 @@ Algorithm and formulation:
   sum_i t_i - sum_i p_i * log(pbar_i).
 - This yields a nonconvex quadratic model; the implementation sets
   NonConvex=2 to let Gurobi handle it.
+- The variables p_i have the lower bound 1e-12, so that the logarithm is
+  defined; the model is therefore a restriction of the problem above.
 
 Gurobi solves this formulation directly and returns the projection and
 objective.

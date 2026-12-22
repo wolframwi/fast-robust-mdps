@@ -1,6 +1,19 @@
 # Fast robust Bellman (projection oracle)
 
-This folder implements a robust Bellman update for a single state using a
+**Status.** This file describes `bellman.{hpp,cpp}`, the routine of the first
+submission. The experiments of the revised manuscript use two other routines of
+this folder, which their header files document:
+
+- `exact.{hpp,cpp}`: the exact update of Theorem 2 for the norm-based ambiguity
+  sets, from the projection profiles in `../profile`, `../l1/profile` and
+  `../l2/profile`;
+- `certified.{hpp,cpp}`: the bisection of Theorem 1 with the certified
+  projections in `../kl/projection/certified.cpp` and
+  `../burg/projection/certified.cpp`.
+
+All routines return the value of the update and no policy.
+
+`bellman.{hpp,cpp}` implements a robust Bellman update for a single state using a
 projection oracle for the ambiguity set. The update solves
 
 minimize  t

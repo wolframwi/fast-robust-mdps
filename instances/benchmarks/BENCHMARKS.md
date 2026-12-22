@@ -11,6 +11,10 @@ Each instance folder contains:
 - `mild.amb`, `moderate.amb`, `severe.amb`: ambiguity files.
 - `generate.py`: per-instance generator that re-creates the files.
 
+The instance files are not tracked in git: the generators write them, and the
+archive of the GitHub release `revision-1` contains `nominal.mdp` and
+`moderate.amb`, which the experiments use (see `README.md` in this folder).
+
 The shared helpers live in `instances/benchmarks/benchmark_generation.py`, and
 the per-instance `generate.py` scripts are invoked via
 `instances/benchmarks/generate_all.sh`.
@@ -58,7 +62,12 @@ SIGMA_L2
 
 These instances are generated directly from Gymnasium transition tables or
 full enumeration of the Gym rules.
-Initial distributions follow Gymnasium's `env.unwrapped.isd` for each domain.
+Initial distributions follow Gymnasium's `env.unwrapped.isd` (or
+`env.unwrapped.initial_state_distrib`, depending on the environment) for each
+domain. The generators copy the transition tables and ignore their termination
+flags: the terminal states of `frozenlake4x4` and `frozenlake8x8` are absorbing
+in the tables, whereas `cliffwalking` and `taxi` continue after they have
+reached their goal states.
 
 - `blackjack` (Blackjack-v1)
   - Source: Gymnasium `gymnasium.envs.toy_text.blackjack`.
@@ -68,10 +77,11 @@ Initial distributions follow Gymnasium's `env.unwrapped.isd` for each domain.
     usable ace in `{0,1}`, plus terminal win/lose/draw states.
   - Actions: stick (0), hit (1).
 
-- `cliffwalking` (CliffWalking-v0)
-  - Source: Gymnasium `CliffWalking-v0` transition table.
+- `cliffwalking` (CliffWalking-v1)
+  - Source: Gymnasium `CliffWalking-v1` transition table.
   - Rewards: per Gym default (step cost `-1`, cliff `-100`).
-  - Actions: 4 cardinal moves; terminal state is absorbing.
+  - Actions: 4 cardinal moves; the goal state is not absorbing (the process
+    continues from it as the table specifies).
 
 - `frozenlake4x4`, `frozenlake8x8` (FrozenLake-v1)
   - Source: Gymnasium `FrozenLake-v1`, slippery (stochastic) dynamics.
@@ -82,6 +92,7 @@ Initial distributions follow Gymnasium's `env.unwrapped.isd` for each domain.
   - Source: Gymnasium `Taxi-v3` transition table.
   - Rewards: per Gym default (step `-1`, illegal pickup/dropoff `-10`,
     successful dropoff `+20`).
+  - The process continues after a successful dropoff, as the table specifies.
 
 ### pymdptoolbox
 
@@ -153,14 +164,19 @@ robust MDP and DP literature.
 
 ## Discount factor
 
-All instances use a discount factor of `0.99`, matching common practice in the
-benchmark literature and Gymnasium defaults for the toy_text suite.
+All instances use a discount factor of `0.99`.
 
 ## Regeneration
 
-From the repo root:
+From the repo root, in a Python environment with `numpy`, `gymnasium` and
+`pymdptoolbox` (which needs `scipy`):
 
 ```bash
-. .venv/bin/activate
 bash instances/benchmarks/generate_all.sh
 ```
+
+The generators request the Gymnasium environments `CliffWalking-v1` and
+`Taxi-v3`, which Gymnasium offers together in its versions 1.2: earlier versions
+lack `CliffWalking-v1`, and versions from 1.3.0 on have replaced `Taxi-v3`. With
+Gymnasium 1.2.0 or 1.2.3 and pymdptoolbox 4.0b3, the generators reproduce the
+`nominal.mdp` and `moderate.amb` files of the release archive byte for byte.

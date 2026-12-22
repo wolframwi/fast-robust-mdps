@@ -14,7 +14,12 @@ instances plus runtime and correctness tests.
 - `algorithms/`: Core algorithms (projections, Bellman operators, value
   iteration).
 - `instances/`: Benchmark and synthetic MDP instances.
-- `tests/`: Correctness tests, runtime benchmarks, and profiling utilities.
+- `tests/`: Correctness tests, runtime benchmarks, and profiling utilities of
+  the first submission.
+- `revision/`: Experiment driver, analysis scripts and results of the revised
+  manuscript (see `README_REVISION.md`).
+- `lean/`: Lean 4 formalization of the statements and proofs of the
+  manuscript's numbered results (see `lean/README.md`).
 
 ## Algorithms
 
@@ -23,20 +28,30 @@ instances plus runtime and correctness tests.
 - Robust Bellman operators using the above ambiguity sets.
 - A generic value-iteration loop in `algorithms/value_iteration.hpp`.
 
-Each algorithm folder contains a `description.md` that documents the model and
-method.
+The algorithm folders of the first submission contain a `description.md` that
+documents the model and method. The routines that the revision added are
+documented in their header files and in `README_REVISION.md`; the
+`description.md` files of `algorithms/fast` say which routines the experiments
+of the revised manuscript use.
 
 ## Instances
 
 - `instances/benchmarks/` contains standard MDP benchmarks. Each benchmark
-  includes `nominal.mdp` and ambiguity files, plus a `description.md`.
-- `instances/synthetic/` contains generated synthetic instances used for
+  folder holds its generator and a `description.md`.
+- `instances/synthetic/` describes the generated synthetic instances used for
   scaling studies.
+
+The instance files themselves (`*.mdp`, `*.amb`) are not tracked in git. They
+are attached to the GitHub release `revision-1` as `instances-2026-12-02.zip`,
+which unzips into `instances/`.
 
 See `instances/benchmarks/README.md` for detailed benchmark sources and
 regeneration notes.
 
 ## Tests and benchmarks
+
+The folder `tests/` belongs to the first submission. The tests and experiments
+of the revised manuscript are in `revision/rerun` (see `README_REVISION.md`).
 
 - `tests/correctness/`: Unit-style checks for algorithm correctness.
 - `tests/runtime/`: Runtime benchmarks for projections, Bellman updates, and
@@ -56,5 +71,6 @@ The fast projection/Bellman implementations do not require these solvers.
 
 There is no single top-level build script in this repository. Most experiments
 and benchmarks are driven by the C++ sources under `tests/` and by instance
-files under `instances/`. If you want a specific build/run workflow documented,
-let me know and I can add a `BUILDING.md` or expand this README.
+files under `instances/`. The experiments of the revised manuscript have their
+own driver and Makefile; `README_REVISION.md` describes how to build and run
+them.

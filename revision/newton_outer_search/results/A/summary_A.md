@@ -2,7 +2,7 @@
 
 Source: `../results/A/raw_A.csv`; 80640 runs = (instance, budget, eps) triples; 3200 instances.
 
-Columns: `bisect` = bisection on [L, U] with U = max_a b_a^T pbar_a; `newton` = safeguarded Newton (KL: includes the evaluation of f(L); Burg: f(L) = +inf, no evaluation); ratio = bisect/newton; `skipL` = Newton without evaluating f(L) (KL only; equal to newton for Burg); `code-bisect` = halvings of the repository bisection on [L, max_a max_i b_ai]; fail = |theta - theta*| > eps against a brentq reference; bound viol. = iterations with t_N > theta* or u < theta* (tolerance 1e-12).
+Columns: `bisect` = bisection on [L, U] with U = max_a b_a^T pbar_a; `newton` = safeguarded Newton (KL: includes the evaluation of f(L); Burg: f(L) = +inf, no evaluation); ratio = bisect/newton; `skipL` = Newton without evaluating f(L) (KL only; equal to newton for Burg); `code-bisect` = halvings of the repository bisection on [L, max_a max_i b_ai]; fail = |theta - theta*| > eps (1 + 1e-9) + 1e-12 against a brentq reference; bound viol. = iterations with t_N > theta* or u < theta* (tolerance 1e-12).
 
 ## 1. By divergence and eps (all budgets, sizes, rows, payoffs)
 

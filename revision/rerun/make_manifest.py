@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Job manifest for the revision r1 re-run of the experiments (all on novatech-ai).
+"""Job manifest for the experiments of the revised manuscript.
 
 One line per job: id, phase, priority, experiment, set, method, instance, amb, out, time
 limit (s) and extra arguments. Phases: 0 = high-accuracy reference value iterations;
 1 = our methods, homotopy and the reference projections/Bellman updates (quick);
 2 = solvers; 3 = first-order method of Grand-Clement and Kroer, which stops at the accuracy
 that our value iteration reached on the same instance (needs phases 0 and 1; the lines are
-only written once these results exist). Usage: python3 make_manifest.py [gurobi] > manifest.tsv
+only written once these results exist, so the manifest is generated again for phase 3).
+Usage: python3 make_manifest.py [gurobi] > manifest.tsv
 """
 import os
 import re

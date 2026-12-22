@@ -1,7 +1,7 @@
 // Correctness tests for the revised fast algorithms (revision r1):
 //   l1/l2 projections and profiles, exact Bellman updates (Theorem 2), certified KL/Burg
-//   projections and Bellman updates (Theorems 1, 6, 7), against MOSEK and Gurobi and against
-//   regression cases.
+//   projections and Bellman updates (Theorems 1, 6, 7), against MOSEK and against regression
+//   cases.
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
@@ -228,7 +228,7 @@ int main() {
                                               " exact Bellman vs MOSEK trial " +
                                               std::to_string(trial) + " fast=" +
                                               std::to_string(th) + " mosek=" + std::to_string(ref));
-      // H(theta*) <= kappa and H slightly below exceeds kappa
+      // H(theta*) <= kappa
       const double h = fast_bellman_exact::total(prof, th);
       check(h <= kappa * (1 + 1e-9) + 1e-12, "exact Bellman feasibility");
     }

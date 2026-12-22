@@ -35,7 +35,7 @@ group	cplex	fast	gurobi	mosek
 ('syn', 90, 10)	838.7	3.495	895.9	1846
 ('syn', 90, 90)	835.4	3.47	902	1805
 accuracy cplex: max|value-ref|=7.73e-07 over 444380 (errors 0), max constraint residual=9.09e-13
-accuracy fast: max|value-ref|=0 over 444380 (errors 0), max constraint residual=0
+accuracy fast: max|value-ref|=0 over 444380 (errors 0)
 accuracy gurobi: max|value-ref|=7.05e-07 over 444380 (errors 0), max constraint residual=9.09e-13
 accuracy mosek: max|value-ref|=3.05e-09 over 444380 (errors 0), max constraint residual=9.09e-13
 == projection l2
@@ -114,9 +114,9 @@ group	fast	mosek	reference
 ('syn', 80, 80)	15.77	5245	22.16
 ('syn', 90, 10)	17.04	5370	23.61
 ('syn', 90, 90)	18.22	5640	24.17
-accuracy fast: max|value-ref|=4.99e-11 over 444380 (errors 0), max constraint residual=0
+accuracy fast: max|value-ref|=4.99e-11 over 444380 (errors 0)
 accuracy mosek: max|value-ref|=4.17e-07 over 444380 (errors 0), max constraint residual=0.000333
-accuracy reference: max|value-ref|=0 over 444380 (errors 0), max constraint residual=0
+accuracy reference: max|value-ref|=0 over 444380 (errors 0)
 == projection burg
 group	fast	mosek	reference
 ('bench', 'blackjack', 0)	14.21	2.571e+04	147.4
@@ -153,9 +153,9 @@ group	fast	mosek	reference
 ('syn', 80, 80)	3.045	5383	26.18
 ('syn', 90, 10)	3.436	5722	29.82
 ('syn', 90, 90)	3.48	6403	29.57
-accuracy fast: max|value-ref|=4.98e-11 over 444380 (errors 0), max constraint residual=0
+accuracy fast: max|value-ref|=4.98e-11 over 444380 (errors 0)
 accuracy mosek: max|value-ref|=2.99e-07 over 444380 (errors 0), max constraint residual=0.000269
-accuracy reference: max|value-ref|=0 over 444380 (errors 0), max constraint residual=0
+accuracy reference: max|value-ref|=0 over 444380 (errors 0)
 == bellman l1
 group	cplex	fast	gurobi	homotopy	mosek
 ('bench', 'blackjack', 0)	8745	16.24	5885	216.1	1.979e+04
@@ -192,11 +192,11 @@ group	cplex	fast	gurobi	homotopy	mosek
 ('syn', 80, 80)	1.325e+05	323.7	1.769e+05	1.81e+04	2.781e+05
 ('syn', 90, 10)	1.625e+04	47.13	1.147e+04	3125	3.251e+04
 ('syn', 90, 90)	2.026e+05	406.5	2.718e+05	2.859e+04	3.718e+05
-accuracy cplex: max|value-ref|=1.46e-05 over 20500 (errors 0), max constraint residual=0
-accuracy fast: max|value-ref|=0 over 20500 (errors 0), max constraint residual=0
-accuracy gurobi: max|value-ref|=2.35e-05 over 20500 (errors 0), max constraint residual=0
-accuracy homotopy: max|value-ref|=9.95e-07 over 20500 (errors 0), max constraint residual=0
-accuracy mosek: max|value-ref|=1.42e-07 over 20500 (errors 0), max constraint residual=0
+accuracy cplex: max|value-ref|=1.46e-05 over 20500 (errors 0)
+accuracy fast: max|value-ref|=0 over 20500 (errors 0)
+accuracy gurobi: max|value-ref|=2.35e-05 over 20500 (errors 0)
+accuracy homotopy: max|value-ref|=9.95e-07 over 20500 (errors 0)
+accuracy mosek: max|value-ref|=1.42e-07 over 20500 (errors 0)
 == bellman l2
 group	cplex	fast	gurobi	mosek
 ('bench', 'blackjack', 0)	2.428e+04	208.9	1.219e+04	7896
@@ -233,10 +233,10 @@ group	cplex	fast	gurobi	mosek
 ('syn', 80, 80)	1.381e+06	901.8	1.548e+05	9.798e+04
 ('syn', 90, 10)	4.474e+04	142	1.707e+04	1.122e+04
 ('syn', 90, 90)	2.024e+06	1280	2.131e+05	1.307e+05
-accuracy cplex: max|value-ref|=1.03 over 20500 (errors 0), max constraint residual=0
-accuracy fast: max|value-ref|=0 over 20500 (errors 0), max constraint residual=0
-accuracy gurobi: max|value-ref|=0.0984 over 20500 (errors 0), max constraint residual=0
-accuracy mosek: max|value-ref|=0.00227 over 20500 (errors 0), max constraint residual=0
+accuracy cplex: max|value-ref|=1.03 over 20500 (errors 0)
+accuracy fast: max|value-ref|=0 over 20500 (errors 0)
+accuracy gurobi: max|value-ref|=0.0984 over 20500 (errors 0)
+accuracy mosek: max|value-ref|=0.00227 over 20500 (errors 0)
 == bellman kl
 group	fast	mosek	reference
 ('bench', 'blackjack', 0)	891.1	6.131e+04	3648
@@ -273,9 +273,9 @@ group	fast	mosek	reference
 ('syn', 80, 80)	482.8	1.606e+06	1869
 ('syn', 90, 10)	355.2	1.042e+05	1760
 ('syn', 90, 90)	565.5	2.859e+06	2040
-accuracy fast: max|value-ref|=4.97e-07 over 20500 (errors 0), max constraint residual=0
-accuracy mosek: max|value-ref|=0.00626 over 19980 (errors 520), max constraint residual=0
-accuracy reference: max|value-ref|=0 over 20500 (errors 0), max constraint residual=0
+accuracy fast: max|value-ref|=4.97e-07 over 20500 (errors 0)
+accuracy mosek: max|value-ref|=0.00626 over 19980 (errors 520)
+accuracy reference: max|value-ref|=0 over 20500 (errors 0)
 == bellman burg
 group	fast	mosek	reference
 ('bench', 'blackjack', 0)	227.3	7.62e+04	2838
@@ -312,9 +312,9 @@ group	fast	mosek	reference
 ('syn', 80, 80)	122.4	1.562e+06	1436
 ('syn', 90, 10)	89.27	8.301e+04	1271
 ('syn', 90, 90)	147.3	2.336e+06	1571
-accuracy fast: max|value-ref|=4.97e-07 over 20500 (errors 0), max constraint residual=0
-accuracy mosek: max|value-ref|=0.00993 over 20499 (errors 1), max constraint residual=0
-accuracy reference: max|value-ref|=0 over 20500 (errors 0), max constraint residual=0
+accuracy fast: max|value-ref|=4.97e-07 over 20500 (errors 0)
+accuracy mosek: max|value-ref|=0.00993 over 20499 (errors 1)
+accuracy reference: max|value-ref|=0 over 20500 (errors 0)
 == vi l1
 group	cplex	fast	gurobi	homotopy	mosek	reference
 ('bench', 'blackjack', 0)	2689	5.402	2218	48.53	6097	7.175
@@ -437,7 +437,7 @@ group	fast	fom	mosek	reference
 ('syn', 90, 90)	43.17	---	---	204.3
 accuracy fast: max ||v - v_ref|| = 0.00991 over 205 solved runs, status {'ok': 205}
 accuracy fom: max ||v - v_ref|| = 0.00991 over 154 solved runs, status {'target': 154, 'timeout': 51}
-accuracy mosek: max ||v - v_ref|| = 0.00989 over 116 solved runs, status {'ok': 116, 'error:MOSEK failed to solve KL Bellman (sol=1, prob=0)': 89}
+accuracy mosek: max ||v - v_ref|| = 0.00989 over 116 solved runs, status {'error:MOSEK failed to solve KL Bellman (sol=1, prob=0)': 89, 'ok': 116}
 accuracy reference: max ||v - v_ref|| = 0 over 205 solved runs, status {'ok': 205}
 == vi burg
 group	fast	mosek	reference
@@ -476,5 +476,5 @@ group	fast	mosek	reference
 ('syn', 90, 10)	5.958	4197 (1/10)	67.45
 ('syn', 90, 90)	10.42	---	100.9
 accuracy fast: max ||v - v_ref|| = 0.00991 over 205 solved runs, status {'ok': 205}
-accuracy mosek: max ||v - v_ref|| = 0.0099 over 83 solved runs, status {'ok': 83, 'error:MOSEK failed to solve Burg Bellman (sol=1, prob=0)': 122}
+accuracy mosek: max ||v - v_ref|| = 0.0099 over 83 solved runs, status {'error:MOSEK failed to solve Burg Bellman (sol=1, prob=0)': 122, 'ok': 83}
 accuracy reference: max ||v - v_ref|| = 0 over 205 solved runs, status {'ok': 205}

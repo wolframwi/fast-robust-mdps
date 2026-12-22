@@ -3,97 +3,97 @@
 4.974530156687251e-07,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|burg|mosek": [
 0.009933236507094989,
 20499,
 1,
-0.0
+null
 ],
 "acc_bellman|burg|reference": [
 0.0,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|kl|fast": [
 4.969842848367989e-07,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|kl|mosek": [
 0.0062623836834063695,
 19980,
 520,
-0.0
+null
 ],
 "acc_bellman|kl|reference": [
 0.0,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l1|cplex": [
 1.4569305918143982e-05,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l1|fast": [
 0.0,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l1|gurobi": [
 2.3489080447802735e-05,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l1|homotopy": [
 9.953661219697096e-07,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l1|mosek": [
 1.4184696794927731e-07,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l2|cplex": [
 1.0345698212267962,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l2|fast": [
 0.0,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l2|gurobi": [
 0.09840017949045432,
 20500,
 0,
-0.0
+null
 ],
 "acc_bellman|l2|mosek": [
 0.0022661868779323413,
 20500,
 0,
-0.0
+null
 ],
 "acc_projection|burg|fast": [
 4.984279655673163e-11,
 444380,
 0,
-0.0
+null
 ],
 "acc_projection|burg|mosek": [
 2.9876816753926505e-07,
@@ -105,13 +105,13 @@
 0.0,
 444380,
 0,
-0.0
+null
 ],
 "acc_projection|kl|fast": [
 4.994316071815774e-11,
 444380,
 0,
-0.0
+null
 ],
 "acc_projection|kl|mosek": [
 4.172506876676252e-07,
@@ -123,7 +123,7 @@
 0.0,
 444380,
 0,
-0.0
+null
 ],
 "acc_projection|l1|cplex": [
 7.732451137165697e-07,
@@ -135,7 +135,7 @@
 0.0,
 444380,
 0,
-0.0
+null
 ],
 "acc_projection|l1|gurobi": [
 7.053495229558671e-07,

@@ -214,7 +214,9 @@ theorem deterministic_kl_profile (q b : S → ℝ) (hq : q ∈ stdSimplex ℝ S)
     · simp [he]
     · rw [hdet i he] at hi; exact (lt_irrefl _ hi).elim
 
-/-- Table 1's KL inner scale vanishes for minimum positive mass one. -/
+/-- The scale `R * (-log qmin / ω)` of the inner KL bisection vanishes for minimum positive
+mass one, so that no halvings are needed. (Table 1 of the manuscript reads `log x` as
+`log (2 + x)` in its complexity bounds, so that its entry stays positive.) -/
 theorem deterministic_kl_steps (R ω δ : ℝ) :
     Bisection.steps (R * (-Real.log 1 / ω)) δ = 0 := by simp [Bisection.steps, Real.logb]
 

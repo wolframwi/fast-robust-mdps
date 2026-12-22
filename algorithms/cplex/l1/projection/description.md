@@ -13,5 +13,4 @@ Algorithm and formulation:
   t_i >= p_i - pbar_i and t_i >= -p_i + pbar_i.
 - The problem becomes a plain LP in (p, t).
 
-CPLEX solves this LP directly. This is the exact formulation described in
-`/home/wwiesema/L1_projection.md`.
+CPLEX solves this LP directly.

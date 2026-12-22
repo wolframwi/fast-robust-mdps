@@ -13,6 +13,8 @@ Algorithm and formulation:
 - Minimize the linear objective -sum_i pbar_i * y_i.
 - This is a nonlinear (log) model; the implementation sets NonConvex=2 to let
   Gurobi handle it.
+- The variables p_i have the lower bound 1e-12, so that the logarithm is
+  defined.
 - After solving, the code adds the constant sum_i pbar_i * log(pbar_i) to
   recover the full Burg divergence value.
 

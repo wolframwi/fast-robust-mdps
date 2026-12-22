@@ -11,7 +11,6 @@ Algorithm and formulation:
 - Introduce epigraph variables t_i >= |p_i - pbar_i|.
 - Replace absolute values with linear constraints
   t_i >= p_i - pbar_i and t_i >= -p_i + pbar_i.
-- This yields a linear program that MOSEK solves exactly.
+- This yields a linear program that MOSEK solves to its default tolerances.
 
-This is the same LP reformulation summarized in
-`/home/wwiesema/L1_projection.md`.
+The CPLEX implementation (`algorithms/cplex/l1/projection`) uses the same LP reformulation.

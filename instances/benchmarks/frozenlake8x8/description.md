@@ -4,6 +4,7 @@ Source: Gymnasium `FrozenLake-v1` (toy_text), 8x8 map.
 
 Imported directly from Gymnasium by reading `env.unwrapped.P` with
 `is_slippery=True`. Rewards are 1 on goal, 0 otherwise. Actions are the four
-cardinal moves.
+cardinal moves. The holes and the goal are absorbing in the table.
 
-Initial distribution: Gymnasium `env.unwrapped.isd` (deterministic start state).
+Initial distribution: Gymnasium `env.unwrapped.isd` or
+`env.unwrapped.initial_state_distrib` (deterministic start state).

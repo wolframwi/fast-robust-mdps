@@ -9,7 +9,9 @@ and writes results/projection_summary.tsv with one row per run:
 where the last four quantities compare every projection with the same projection of the
 reference method (our exact algorithms "fast" for l1/l2, "reference" for KL/Burg) exactly as
 analyze.accuracy does. analyze.py and export_medians.py use this file when the per-projection
-files are absent, and they then produce the same tables.
+files are absent, and they then produce the same tables. The results archive contains this
+summary but not the per-projection files: the script then finds no runs and leaves the summary
+as it is.
 """
 import math
 import os
@@ -56,6 +58,9 @@ def main():
                             cons = max(cons, c)
                 lines.append("\t".join([s, method, tag, str(len(rows)), fmt(med), str(int(has_ref)),
                                         str(n), fmt(worst), str(bad), fmt(cons)]))
+    if len(lines) == 1:
+        sys.exit("no per-projection files under %s: %s is left unchanged"
+                 % (os.path.join(res, "projection"), out))
     with open(out, "w") as fh:
         fh.write("\n".join(lines) + "\n")
     print("wrote %s (%d runs)" % (out, len(lines) - 1))

@@ -13,6 +13,3 @@ Algorithm and formulation:
 - Each constraint t_i >= p_i * log(p_i / pbar_i) is represented using
   MOSEK's relative-entropy (exponential-cone) modeling.
 - Minimize sum_i t_i subject to the linear constraints on p.
-
-This is the exact conic formulation described in
-`/home/wwiesema/KL_projection.md`.

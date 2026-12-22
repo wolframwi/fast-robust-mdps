@@ -1,6 +1,6 @@
 # Edge cases
 
-The formalization found two edge cases that an earlier version of the manuscript did not treat explicitly. The manuscript of 17 December 2026 handles both.
+The formalization found two edge cases that an earlier version of the manuscript did not treat explicitly. The manuscript of 22 December 2026 handles both.
 
 ## Theorem 3 at one state
 

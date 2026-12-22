@@ -48,5 +48,5 @@ export -f run_job
   grep '|random,vi0|' "$jobs_file"; } |
   tr '\n' '\0' | xargs -0 -P "$NPAR" -I{} bash -c 'run_job "$@"' _ {}
 
-../../.venv/bin/python python/summarize_B.py "$OUT" > results/B/summary_B.md
+"${PYTHON:-python3}" python/summarize_B.py "$OUT" > results/B/summary_B.md
 echo "done; summary in results/B/summary_B.md"

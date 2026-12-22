@@ -3,7 +3,8 @@ import Mathlib
 /-!
 # Recovery of the policy from the one-action projections
 
-This module treats one state and a fixed value estimate (Corollary 1, Appendix A).
+This module treats one state and a fixed value estimate (Corollary 1 and
+Observation 3, Appendix A).
 `Row a` ranges over the transition rows with finite deviation for action `a`.
 The omitted infinite-deviation rows cannot occur under a finite budget. The
 projection itself may equal `⊤`, for example when no such row satisfies the cap.
@@ -146,7 +147,7 @@ theorem continuous_aggregate {P : A → ℝ → WithTop ℝ} {θ : ℝ}
 
 omit [Fintype A] in
 /-- On finite-cost rows, a supporting slope is equivalent to its negative
-satisfying the Lagrangian lower bound (last paragraph of the proof). -/
+satisfying the Lagrangian lower bound (Observation 3). -/
 theorem support_iff_multiplier_bound {payoff cost : (a : A) → Row a → ℝ}
     {profile : A → ℝ → WithTop ℝ} (hp : IsProjection payoff cost profile)
     (a : A) {θ base g : ℝ} (hg : g ≤ 0) :

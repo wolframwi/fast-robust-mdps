@@ -10,8 +10,9 @@ subject to b^T p <= beta, 1^T p = 1, p >= 0.
 Algorithm and formulation:
 - The squared L2 objective is a convex quadratic function.
 - The constraints are linear.
-- This yields a convex QP that CPLEX solves exactly.
+- This yields a convex QP that CPLEX solves to its default tolerances.
+- The weights w multiply the squared deviations: for the deviation measure
+  sum_i sigma_i^2 (p_i - pbar_i)^2 of the manuscript, pass w_i = sigma_i^2.
 
 The minimizer of the squared L2 objective is the same as the minimizer of the
-unsquared L2 norm, so this QP gives the correct projection point. See
-`/home/wwiesema/L2_projection.md`.
+unsquared L2 norm, so this QP gives the correct projection point.

@@ -6,7 +6,7 @@ short.list: one line per array index, a comma-separated list of manifest ids tha
   and the fast and homotopy value iterations of one set and instance.
 long.list:  one solver value iteration per line, longest first (24-hour limit).
 fom.list:   one first-order run per line (phase 3; written when present in the manifest).
-Phase 0 (reference value iterations, untimed) ran on novatech-ai and is left out.
+Phase 0 (reference value iterations, untimed) ran on a workstation and is left out.
 Usage: python3 make_arrays.py ../manifest.tsv
 """
 import collections

@@ -2,10 +2,11 @@
 #PBS -l select=1:ncpus=4:mem=16gb:cpu_type=rome
 #PBS -l walltime=01:00:00
 #PBS -N rerun_test
-#PBS -o /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/test_job.out
-#PBS -e /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/test_job.err
+#PBS -o test_job.out
+#PBS -e test_job.err
+# Smoke test of the build on a compute node. Submit from this folder with: qsub test_job.pbs
 set -u
-cd "$HOME/fast-robust-mdps-revision"
+cd "$PBS_O_WORKDIR/../../.."
 export MOSEKLM_LICENSE_FILE=$HOME/mosek.lic GRB_LICENSE_FILE=$HOME/gurobi.lic
 export MKL_DEBUG_CPU_TYPE=5 MKL_ENABLE_INSTRUCTIONS=AVX2 OMP_NUM_THREADS=1
 echo "node: $(hostname)"; lscpu | grep "Model name"

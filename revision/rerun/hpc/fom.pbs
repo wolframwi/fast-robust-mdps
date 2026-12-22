@@ -3,10 +3,11 @@
 #PBS -l walltime=24:00:00
 #PBS -N rr_fom
 #PBS -j oe
-#PBS -o /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc/logs/
-# Revision r1 re-run on CX3 (AMD EPYC 7742 nodes, one core per job). Submit from this folder
+#PBS -o logs/
+# Runs of the revised manuscript on a PBS cluster (AMD EPYC 7742 nodes, one core per job).
+# Create the folder logs and submit from this folder
 # with: qsub -J 1-<number of lines in fom.list> fom.pbs
-cd /rds/general/user/wwiesema/home/fast-robust-mdps-revision/revision/rerun/hpc
+cd "$PBS_O_WORKDIR"
 export MOSEKLM_LICENSE_FILE=$HOME/mosek.lic GRB_LICENSE_FILE=$HOME/gurobi.lic
 export MKL_DEBUG_CPU_TYPE=5 MKL_ENABLE_INSTRUCTIONS=AVX2 OMP_NUM_THREADS=1
 python3 run_index.py ../manifest_fom.tsv fom.list $PBS_ARRAY_INDEX 84600

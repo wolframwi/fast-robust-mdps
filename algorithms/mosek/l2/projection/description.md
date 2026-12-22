@@ -8,9 +8,11 @@ minimize  sum_i w_i * (p_i - pbar_i)^2
 subject to b^T p <= beta, 1^T p = 1, p >= 0.
 
 Algorithm and formulation:
-- The squared L2 objective is convex quadratic; constraints are linear.
-- This yields a convex QP that MOSEK solves exactly.
-- The minimizer matches the unsquared L2 projection because x -> x^2 is
+- The code minimizes t subject to (t, sqrt(w) * (p - pbar)) in the quadratic
+  cone and the linear constraints, that is, the unsquared weighted L2 norm, and
+  it returns t^2.
+- The minimizer matches that of the squared objective because x -> x^2 is
   monotone on [0, infinity).
-
-See `/home/wwiesema/L2_projection.md` for the modeling notes.
+- MOSEK solves this conic problem to its default tolerances.
+- The weights w multiply the squared deviations: for the deviation measure
+  sum_i sigma_i^2 (p_i - pbar_i)^2 of the manuscript, pass w_i = sigma_i^2.

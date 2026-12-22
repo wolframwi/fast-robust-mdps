@@ -48,7 +48,7 @@ int main(int argc, char** argv) {
   std::uniform_real_distribution<double> U01(0.0, 1.0);
   std::uniform_int_distribution<int> sd(0, S - 1), ad(0, A - 1);
   const double qs[] = {1e-3, 1e-2, 0.1, 0.5, 0.9, 0.99};
-  std::printf("| divergence | q | max |obj copy - obj repo| | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |\n");
+  std::printf("| divergence | q | max abs(obj copy - obj repo) | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |\n");
   std::printf("|---|---|---|---|---|\n");
   for (int div = 0; div < 2; ++div) {
     for (double q : qs) {

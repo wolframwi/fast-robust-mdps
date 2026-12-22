@@ -14,4 +14,5 @@ Algorithm and formulation:
   u_i >= p_i * log(p_i / pbar_i).
 - Constrain sum_i u_i <= kappa and minimize t.
 
-This is the exact conic formulation solved by MOSEK.
+MOSEK solves this conic reformulation, which is equivalent to the problem above,
+to its default tolerances.

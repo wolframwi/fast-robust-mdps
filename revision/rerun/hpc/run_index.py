@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the manifest jobs of one PBS array index (revision r1, CX3).
+"""Run the manifest jobs of one PBS array index.
 
 Usage: python3 run_index.py <manifest.tsv> <list file> <PBS_ARRAY_INDEX> [max seconds]
 The list line with the given (1-based) index holds comma-separated manifest ids; the jobs run

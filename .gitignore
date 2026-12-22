@@ -22,6 +22,6 @@ venv/
 _sources/open_spiel/
 _sources/
 
-# Large generated / instance files (temporarily ignored)
+# Instance files (distributed as an asset of the GitHub release, see README_REVISION.md)
 instances/**/*.mdp
 instances/**/*.amb

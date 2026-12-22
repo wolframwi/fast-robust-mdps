@@ -2,7 +2,7 @@
 
 This is the standalone Lean 4 project for the revised manuscript. The [coverage table](Coverage.md) links the paper’s numbered results to Lean declarations and records any differences in their statements. [Edge cases](AlgorithmFindings.md) describes two cases that the formalization found in an earlier version of the manuscript, a single state in Theorem 3 and deterministic transitions in the KL complexity estimate of Table 1, and how the manuscript now handles them.
 
-Both checks passed on 3 December 2026. The Lean kernel replayed 2,382 project declarations. The coverage table was last compared with the manuscript on 17 December 2026. The [verification record](Coverage.md#verification-record) gives the counts and axiom dependencies.
+Both checks passed on 22 December 2026. The Lean kernel replayed 2,382 project declarations. The coverage table was last compared with the manuscript on 22 December 2026. The [verification record](Coverage.md#verification-record) gives the counts and axiom dependencies.
 
 ## Reproduce the checks
 

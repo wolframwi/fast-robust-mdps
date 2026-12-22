@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Tables for Section 6 and Appendix B from the re-run (revision r1).
+"""Medians and accuracies for Section 6 and Appendix B of the revised manuscript.
 
 Reads revision/rerun/results/{projection,bellman,vi}/<set>/<method>/<instance>.* and writes
-summary tables (TSV and LaTeX rows) to revision/rerun/tables/. Aggregation as in the paper:
+the text summary revision/rerun/tables/summary.txt (export_medians.py and make_tables.py
+produce the JSON file and the LaTeX rows from the same functions). Aggregation as in the paper:
 per instance, the median over its projections (S*A) or Bellman samples (100); for synthetic
 instances, the median over the 10 replications of each (S, A); value iteration: one run per
 instance, median over the replications that the method solved ("---" if none), as in the
 submitted paper. Accuracy: maximum absolute deviation from the reference
 (our exact values for l1/l2, high-accuracy certified values for KL/Burg).
-Usage: .venv/bin/python revision/rerun/analyze.py
+Usage: python3 revision/rerun/analyze.py
 """
 import glob
 import math
@@ -93,7 +94,8 @@ def summarize_timing(data):
 
 
 def accuracy(data, ref_method):
-    """{method: max |value - reference|} over all instances (and the KL/Burg widths)."""
+    """{method: (max |value - reference|, number of compared values, number of failed runs,
+    max constraint residual)} over all instances."""
     ref = data.get(ref_method, {})
     res = {}
     for method, insts in data.items():
@@ -115,6 +117,15 @@ def accuracy(data, ref_method):
                     cons = max(cons, c)
         res[method] = (worst, n, bad, cons)
     return res
+
+
+SOLVERS = ("cplex", "gurobi", "mosek")
+
+
+def residual_measured(exp, s, method):
+    """The constraint residual b^T p - beta is measured only where a method returns a primal
+    solution of the projection problem: for the solvers and for our 2-norm projection."""
+    return exp == "projection" and (method in SOLVERS or (s == "l2" and method == "fast"))
 
 
 def projection_summary(s):
@@ -194,8 +205,10 @@ def main():
                     f"{timing[m].get(g, NAN):.4g}" for m in methods))
             for m in methods:
                 worst, n, bad, cons = acc.get(m, (NAN, 0, 0, NAN))
+                residual = (f", max constraint residual={cons:.3g}"
+                            if residual_measured(exp, s, m) else "")
                 lines.append(f"accuracy {m}: max|value-ref|={worst:.3g} over {n} "
-                             f"(errors {bad}), max constraint residual={cons:.3g}")
+                             f"(errors {bad}){residual}")
     vi = vi_tables()
     for s, methods in vi.items():
         if not methods:
@@ -228,7 +241,8 @@ def main():
             for v in methods[m].values():
                 stat[v[0]] = stat.get(v[0], 0) + 1
             lines.append(f"accuracy {m}: max ||v - v_ref|| = {max(errs) if errs else NAN:.3g} "
-                         f"over {len(errs)} solved runs, status {stat}")
+                         f"over {len(errs)} solved runs, "
+                         f"status {dict(sorted(stat.items(), key=lambda kv: str(kv[0])))}")
     text = "\n".join(lines) + "\n"
     with open(os.path.join(OUT, "summary.txt"), "w") as fh:
         fh.write(text)

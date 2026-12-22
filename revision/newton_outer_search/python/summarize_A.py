@@ -66,7 +66,8 @@ def main():
           "`newton` = safeguarded Newton (KL: includes the evaluation of f(L); Burg: "
           "f(L) = +inf, no evaluation); ratio = bisect/newton; `skipL` = Newton without "
           "evaluating f(L) (KL only; equal to newton for Burg); `code-bisect` = halvings of "
-          "the repository bisection on [L, max_a max_i b_ai]; fail = |theta - theta*| > eps "
+          "the repository bisection on [L, max_a max_i b_ai]; fail = |theta - theta*| > "
+          "eps (1 + 1e-9) + 1e-12 "
           "against a brentq reference; bound viol. = iterations with t_N > theta* or "
           "u < theta* (tolerance 1e-12).")
     print()

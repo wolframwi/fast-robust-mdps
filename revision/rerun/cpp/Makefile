@@ -1,4 +1,4 @@
-# Revision r1 re-run of the numerical experiments (novatech-ai).
+# Experiments of the revised manuscript: driver (rerun) and tests (test_fast).
 CXX ?= g++
 ROOT ?= ../../..
 

@@ -98,7 +98,8 @@ def main():
           "alpha runs; the others return after an O(S) check), `us` = mean wall-clock per "
           "Bellman update (each the median of 3 interleaved repeats), ratios are ratios of "
           "means. `newtonacc` = diagnostic: safeguarded Newton with machine-precision "
-          "projections. fails = updates with |theta - theta_ref| > eps, counted over code, bis, "
+          "projections. fails = updates with |theta - theta_ref| > eps (1 + 1e-6) + 1e-9, counted "
+          "over code, bis, "
           "newton and skipL (reference: bisection with eps = max(1e-11, 64 DBL_EPSILON max|b|) "
           "and machine-precision projections).")
     print()

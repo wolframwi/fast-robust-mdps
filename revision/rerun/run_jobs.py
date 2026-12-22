@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Run the jobs of manifest.tsv in parallel on novatech-ai.
+"""Run the jobs of manifest.tsv in parallel on one machine.
 
 Usage: python3 run_jobs.py manifest.tsv --phase 0 --workers 24 [--methods fast,mosek]
-Jobs whose output exists are skipped, so the runner can be restarted. Every job runs as
+Jobs whose output is complete are skipped, so the runner can be restarted. Every job runs as
 `nice -n 10 rerun ...` with a wall-clock limit (the driver also checks its own limit for
-value iteration). Status lines go to runner_<phase>.log.
+value iteration). Status lines go to runner_<phase>.log. The licenses of MOSEK and Gurobi are
+taken from MOSEKLM_LICENSE_FILE and GRB_LICENSE_FILE, or from ~/mosek.lic and ~/gurobi.lic if
+these variables are not set.
 """
 import argparse
 import concurrent.futures as cf
@@ -18,17 +20,26 @@ BIN = os.path.join(HERE, "cpp", "rerun")
 
 
 def done(job):
-    out = job["out"]
+    """True if the job's output is complete (partial files of stopped jobs do not count);
+    the same test as in hpc/run_index.py."""
     ext = ".summary" if job["experiment"] == "vi" else ".tsv"
-    path = out + ext
+    path = job["out"] + ext
     if not os.path.exists(path):
         return False
-    if job["experiment"] == "vi":
-        with open(path) as fh:
-            return "status=" in fh.read()
     with open(path) as fh:
-        n = sum(1 for line in fh if not line.startswith("#"))
-    return n > 1
+        text = fh.read()
+    if job["experiment"] == "vi":
+        return "status=" in text
+    lines = text.splitlines()
+    if not lines or not lines[0].startswith("#"):
+        return False
+    fields = dict(f.split("=", 1) for f in lines[0][1:].split() if "=" in f)
+    rows = sum(1 for line in lines[1:] if not line.startswith("#")) - 1  # minus column header
+    if job["experiment"] == "projection":
+        expected = int(fields.get("S", "0")) * int(fields.get("A", "0"))
+    else:
+        expected = 100
+    return expected > 0 and rows == expected
 
 
 def run(job, log):
@@ -39,8 +50,8 @@ def run(job, log):
         cmd += job["extra"].split()
     os.makedirs(os.path.dirname(job["out"]), exist_ok=True)
     env = dict(os.environ)
-    env["MOSEKLM_LICENSE_FILE"] = os.path.expanduser("~/mosek.lic")
-    env["GRB_LICENSE_FILE"] = os.path.expanduser("~/gurobi.lic")
+    env.setdefault("MOSEKLM_LICENSE_FILE", os.path.expanduser("~/mosek.lic"))
+    env.setdefault("GRB_LICENSE_FILE", os.path.expanduser("~/gurobi.lic"))
     t0 = time.time()
     try:
         with open(job["out"] + ".stderr", "w") as err:

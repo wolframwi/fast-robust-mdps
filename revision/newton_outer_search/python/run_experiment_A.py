@@ -10,7 +10,7 @@ H-evaluations (one evaluation = A projections) needed by
   newton_skipL  (KL only) safeguarded Newton without the evaluation at L
   bisect_code   halvings needed by the repository bisection, whose interval is
                 [L, max_a max_i b_ai] (count only; independent of f)
-  bisect_paper  halvings needed on the interval [L, Rbar] of Theorem 2 (Rbar = 1)
+  bisect_paper  halvings needed on the interval [L, Rbar] of Theorem 1 (Rbar = 1)
 
 and checks |theta_returned - theta*| <= eps against a brentq reference
 (xtol 1e-15) computed with the same high-accuracy oracle.

@@ -1,4 +1,4 @@
-| divergence | q | max |obj copy - obj repo| | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |
+| divergence | q | max abs(obj copy - obj repo) | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |
 |---|---|---|---|---|
 | kl | 0.001 | 0.00e+00 | 1.12e-04 | n/a |
 | kl | 0.01 | 0.00e+00 | 9.90e-06 | n/a |
@@ -12,7 +12,8 @@
 | burg | 0.5 | 0.00e+00 | 1.92e-06 | 32.682683 |
 | burg | 0.9 | 0.00e+00 | 2.17e-07 | 64.871812 |
 | burg | 0.99 | 0.00e+00 | 1.25e-08 | 68.968586 |
-| divergence | q | max |obj copy - obj repo| | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |
+
+| divergence | q | max abs(obj copy - obj repo) | max rel.err. FD(repo obj) vs -multiplier | max rel.err. FD vs -raw alpha (Burg) |
 |---|---|---|---|---|
 | kl | 0.001 | 0.00e+00 | 9.26e-05 | n/a |
 | kl | 0.01 | 0.00e+00 | 1.06e-05 | n/a |

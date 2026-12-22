@@ -39,7 +39,9 @@ def main():
                 for g, v in groups.items():
                     out["|".join([exp, s, m] + [str(x) for x in g])] = v
             for m, (worst, n, bad, cons) in acc.items():
-                out["acc_" + exp + "|" + s + "|" + m] = [worst, n, bad, cons]
+                # the residual is null where the method returns no primal solution
+                out["acc_" + exp + "|" + s + "|" + m] = [
+                    worst, n, bad, cons if A.residual_measured(exp, s, m) else None]
 
     vi = A.vi_tables()
     acc = {}

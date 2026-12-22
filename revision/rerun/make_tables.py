@@ -5,10 +5,11 @@ with the first-order method) from the JSON written by export_medians.py.
 Usage: python3 revision/rerun/make_tables.py [medians.json] [out dir]
        (defaults: tables/medians.json and tables/)
 Each output file holds the rows of one tabular environment, from the header line to the final
-\\hline \\hline. Times are medians in seconds (value iteration), microseconds (projections)
-and milliseconds (Bellman updates). Value iteration: the median over the instances that the
-method solved, "---" if it solved none, and a superscript with the number of solved
-instances if it solved fewer than all of them.
+\\hline \\hline. The first row after a horizontal line starts with \\Tstrut, a strut that keeps
+exponents clear of the line (\\newcommand{\\Tstrut}{\\rule{0pt}{2.7ex}}). Times are medians in
+seconds (value iteration), microseconds (projections) and milliseconds (Bellman updates).
+Value iteration: the median over the instances that the method solved, "---" if it solved
+none, and a superscript with the number of solved instances if it solved fewer than all of them.
 """
 import json
 import math
@@ -61,12 +62,15 @@ def cell(exp, s, m, g, scale):
 def table(exp, cols, scale, name):
     lines = ["Instance & " + " & ".join("%s %s" % (SET_NAME[s], METHOD_NAME[m]) for s, m in cols)
              + " \\\\", "\\hline"]
+    strut = True  # the next row follows a horizontal line
     for g in GROUPS:
         if g is None:
             lines.append("\\hline")
+            strut = True
             continue
-        lines.append(label(g) + " & " + " & ".join(cell(exp, s, m, g, scale) for s, m in cols)
-                     + " \\\\")
+        lines.append(("\\Tstrut " if strut else "") + label(g) + " & "
+                     + " & ".join(cell(exp, s, m, g, scale) for s, m in cols) + " \\\\")
+        strut = False
     lines[-1] += " \\hline \\hline"
     with open(os.path.join(OUT, name), "w") as fh:
         fh.write("\n".join(lines) + "\n")
@@ -112,7 +116,8 @@ def accuracy_table(name):
         setname = {"l1": "$\\ell_1$-norm", "l2": "$\\ell_2$-norm", "kl": "KL divergence",
                    "burg": "Burg entropy"}[s] if s != prev else ""
         mname = "First-order" if m == "fom" else METHOD_NAME[m]
-        lines.append("%s & %s & %s \\\\" % (setname, mname, " & ".join(cells)))
+        lines.append("%s%s & %s & %s \\\\" % ("\\Tstrut " if s != prev else "", setname, mname,
+                                           " & ".join(cells)))
         prev = s
     lines[-1] += " \\hline \\hline"
     with open(os.path.join(OUT, name), "w") as fh:
